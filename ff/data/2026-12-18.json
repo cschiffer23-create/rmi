@@ -1,10 +1,10 @@
 {
  "schema": "ff-dashboard/v2",
  "date": "2026-12-18",
- "generated_at": "2026-12-18T19:02:27-05:00",
- "updated_label": "Dec 18, 7:02 PM ET",
- "stage": "partial",
- "stage_note": "Partial: Weinstein run pending; refreshes later tonight.",
+ "generated_at": "2026-12-18T19:15:02-05:00",
+ "updated_label": "Dec 18, 7:15 PM ET",
+ "stage": "final",
+ "stage_note": null,
  "data_note": "Research only. Not investment advice. No trades or alerts.",
  "market": {
   "rmi_session": "2026-12-18",
@@ -4497,9 +4497,9 @@
   },
   {
    "name": "Weinstein shadow",
-   "status": "pending",
-   "detail": "Pending",
-   "at": null
+   "status": "warn",
+   "detail": "Run OK",
+   "at": "7:12 PM ET"
   },
   {
    "name": "Deepvue watchlist sync",
@@ -4511,14 +4511,14 @@
  "weinstein": {
   "scorecard_date": "2027-01-08",
   "start_date": "2026-12-09",
-  "runs_completed": 7,
+  "runs_completed": 8,
   "runs_failed": 0,
   "sessions_elapsed": 8,
   "runs_planned": 21,
-  "last_result": null,
-  "last_run": null,
-  "candidates": null,
-  "s2_pct": null,
+  "last_result": "OK",
+  "last_run": "7:12 PM ET",
+  "candidates": 89,
+  "s2_pct": 37.99,
   "note": "Shadow only. The Jan 8 review covers reliability and preliminary results, not proof of an edge."
  },
  "sources": {
