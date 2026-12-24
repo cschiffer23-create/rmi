@@ -1,29 +1,28 @@
 {
  "schema": "ff-dashboard/v2",
  "date": "2026-12-24",
- "generated_at": "2026-12-24T16:43:38-05:00",
- "updated_label": "Dec 24, 4:43 PM ET",
+ "generated_at": "2026-12-24T18:54:24-05:00",
+ "updated_label": "Dec 24, 6:54 PM ET",
  "stage": "final",
  "stage_note": null,
  "data_note": "Research only. Not investment advice. No trades or alerts.",
  "market": {
-  "rmi_session": "2026-12-23",
-  "rmi_stale": true,
+  "rmi_session": "2026-12-24",
+  "rmi_stale": false,
   "indices": [
    {
     "key": "SPX",
     "label": "S&P 500",
-    "date": "2026-12-23",
-    "stale": true,
-    "close": 7378.44,
-    "d1": 0.82,
-    "d5": 5.8,
-    "d20": 2.46,
-    "vs50": -0.45,
-    "vs200": -0.13,
-    "rsi": 54.9,
+    "date": "2026-12-24",
+    "stale": false,
+    "close": 7430.93,
+    "d1": 0.71,
+    "d5": 3.26,
+    "d20": 3.45,
+    "vs50": 0.34,
+    "vs200": 0.54,
+    "rsi": 57.1,
     "spark": [
-     7651.54,
      7666.45,
      7722.72,
      7773.95,
@@ -82,23 +81,23 @@
      7301.33,
      7349.16,
      7318.07,
-     7378.44
+     7378.44,
+     7430.93
     ]
    },
    {
     "key": "QQQ",
     "label": "Nasdaq 100 (QQQ)",
-    "date": "2026-12-23",
-    "stale": true,
-    "close": 677.26,
-    "d1": 1.21,
-    "d5": 6.0,
-    "d20": 6.14,
-    "vs50": 0.51,
-    "vs200": -1.59,
-    "rsi": 55.5,
+    "date": "2026-12-24",
+    "stale": false,
+    "close": 680.84,
+    "d1": 0.53,
+    "d5": 2.02,
+    "d20": 7.4,
+    "vs50": 1.19,
+    "vs200": -1.12,
+    "rsi": 56.6,
     "spark": [
-     739.77,
      742.03,
      749.58,
      756.2,
@@ -157,23 +156,23 @@
      677.9,
      677.99,
      669.19,
-     677.26
+     677.26,
+     680.84
     ]
    },
    {
     "key": "IWM",
     "label": "Russell 2000 (IWM)",
-    "date": "2026-12-23",
-    "stale": true,
-    "close": 266.77,
-    "d1": 0.45,
-    "d5": 3.18,
-    "d20": -0.14,
-    "vs50": -2.07,
-    "vs200": -4.83,
-    "rsi": 47.4,
+    "date": "2026-12-24",
+    "stale": false,
+    "close": 268.07,
+    "d1": 0.49,
+    "d5": 1.19,
+    "d20": -0.3,
+    "vs50": -1.57,
+    "vs200": -4.39,
+    "rsi": 49.3,
     "spark": [
-     277.89,
      279.02,
      281.52,
      283.38,
@@ -232,23 +231,23 @@
      266.81,
      267.59,
      265.58,
-     266.77
+     266.77,
+     268.07
     ]
    },
    {
     "key": "DJIA",
     "label": "Dow",
-    "date": "2026-12-23",
-    "stale": true,
-    "close": 50106.46,
-    "d1": 0.65,
-    "d5": 4.57,
-    "d20": 0.18,
-    "vs50": -1.71,
-    "vs200": -1.49,
-    "rsi": 50.7,
+    "date": "2026-12-24",
+    "stale": false,
+    "close": 50539.15,
+    "d1": 0.86,
+    "d5": 3.2,
+    "d20": 0.71,
+    "vs50": -0.82,
+    "vs200": -0.67,
+    "rsi": 54.0,
     "spark": [
-     50906.05,
      50926.56,
      51176.96,
      51267.9,
@@ -307,23 +306,23 @@
      49574.63,
      49799.83,
      49781.23,
-     50106.46
+     50106.46,
+     50539.15
     ]
    },
    {
     "key": "RSP",
     "label": "Equal-wt S&P (RSP)",
-    "date": "2026-12-23",
-    "stale": true,
-    "close": 216.06,
-    "d1": 0.72,
-    "d5": 3.4,
+    "date": "2026-12-24",
+    "stale": false,
+    "close": 217.85,
+    "d1": 0.83,
+    "d5": 2.48,
     "d20": 0.98,
-    "vs50": -0.13,
-    "vs200": 2.57,
-    "rsi": 52.5,
+    "vs50": 0.64,
+    "vs200": 3.37,
+    "rsi": 56.1,
     "spark": [
-     208.02,
      209.0,
      209.73,
      211.12,
@@ -382,23 +381,23 @@
      215.04,
      214.79,
      214.52,
-     216.06
+     216.06,
+     217.85
     ]
    },
    {
     "key": "SMH",
     "label": "Semis (SMH)",
-    "date": "2026-12-23",
-    "stale": true,
-    "close": 451.68,
-    "d1": 1.76,
-    "d5": 4.49,
-    "d20": 5.84,
-    "vs50": -5.77,
-    "vs200": -14.63,
-    "rsi": 49.4,
+    "date": "2026-12-24",
+    "stale": false,
+    "close": 448.65,
+    "d1": -0.67,
+    "d5": -4.19,
+    "d20": 6.2,
+    "vs50": -5.94,
+    "vs200": -15.24,
+    "rsi": 48.7,
     "spark": [
-     609.0,
      617.81,
      630.6,
      633.9,
@@ -457,25 +456,25 @@
      470.61,
      465.93,
      443.85,
-     451.68
+     451.68,
+     448.65
     ]
    }
   ],
   "health": {
-   "score": 50.9,
+   "score": 56.3,
    "regime": "Neutral",
    "banner": "Mixed conditions",
    "structural": "TRANSITION / MIXED",
    "credit": "STRESS",
    "deltas": {
-    "d1": 2.98,
-    "d5": 14.37,
-    "d10": -5.95,
-    "d20": -2.13
+    "d1": 5.36,
+    "d5": 15.13,
+    "d10": 8.83,
+    "d20": -0.79
    },
    "method": "SBD_V6",
    "spark": [
-    31.2,
     33.0,
     37.3,
     39.0,
@@ -534,10 +533,10 @@
     46.4,
     46.9,
     48.0,
-    50.9
+    50.9,
+    56.3
    ],
    "spark_dates": [
-    "2026-09-30",
     "2026-10-01",
     "2026-10-02",
     "2026-10-05",
@@ -596,15 +595,19 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
    ],
-   "alerts": [],
+   "alerts": [
+    "shortTermThrust",
+    "concentration"
+   ],
    "table": {
-    "aboveBelow50DMA": "Below 50 DMA",
+    "aboveBelow50DMA": "Above 50 DMA",
     "adConfirmText": "A-D confirms",
     "breadth200Regime": "Healthy",
-    "breadth50Regime": "Weak",
-    "tacticalRegime": "Mixed",
+    "breadth50Regime": "Healthy",
+    "tacticalRegime": "Healthy",
     "highsLowsTrend": "Improving",
     "dailyADText": "Advancers led",
     "dailyADTrend": "Improving",
@@ -632,51 +635,51 @@
   "risk": [
    {
     "label": "VIX",
-    "value": 15.68,
-    "d1": -9.63,
-    "date": "2026-12-23",
-    "stale": true
+    "value": 14.82,
+    "d1": -5.48,
+    "date": "2026-12-24",
+    "stale": false
    },
    {
     "label": "VIX / VIX3M",
-    "value": 0.86,
+    "value": 0.82,
     "d1": null,
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "stale": true
    },
    {
     "label": "Dollar (DXY)",
-    "value": 106.35,
-    "d1": 0.21,
-    "date": "2026-12-23",
-    "stale": true
+    "value": 106.12,
+    "d1": -0.22,
+    "date": "2026-12-24",
+    "stale": false
    },
    {
     "label": "RSP/SPY",
     "value": null,
-    "d1": -0.07,
-    "d20": -1.17,
-    "vs50": 0.44,
-    "date": "2026-12-23",
-    "stale": true
+    "d1": 0.04,
+    "d20": -2.23,
+    "vs50": 0.36,
+    "date": "2026-12-24",
+    "stale": false
    },
    {
     "label": "IWM/SPY",
     "value": null,
-    "d1": -0.34,
-    "d20": -2.27,
-    "vs50": -1.47,
-    "date": "2026-12-23",
-    "stale": true
+    "d1": -0.3,
+    "d20": -3.47,
+    "vs50": -1.82,
+    "date": "2026-12-24",
+    "stale": false
    },
    {
     "label": "HYG/IEF",
     "value": null,
-    "d1": 0.12,
-    "d20": 0.68,
-    "vs50": -0.33,
-    "date": "2026-12-23",
-    "stale": true
+    "d1": 0.25,
+    "d20": 1.27,
+    "vs50": -0.05,
+    "date": "2026-12-24",
+    "stale": false
    }
   ],
   "sectors": [
@@ -684,89 +687,89 @@
     "sym": "XLC",
     "cls": "Leading",
     "rank": 1,
-    "rel1": -0.45,
-    "rel20": 9.27,
-    "abs20": 11.65
-   },
-   {
-    "sym": "XLK",
-    "cls": "Improving",
-    "rank": 2,
-    "rel1": 0.47,
-    "rel20": 3.92,
-    "abs20": 6.19
+    "rel1": 0.42,
+    "rel20": 8.44,
+    "abs20": 12.0
    },
    {
     "sym": "XLI",
     "cls": "Weakening",
+    "rank": 2,
+    "rel1": -0.14,
+    "rel20": 0.81,
+    "abs20": 4.12
+   },
+   {
+    "sym": "XLK",
+    "cls": "Improving",
     "rank": 3,
-    "rel1": 0.49,
-    "rel20": 2.08,
-    "abs20": 4.31
+    "rel1": -0.34,
+    "rel20": 4.14,
+    "abs20": 7.56
    },
    {
     "sym": "XLE",
-    "cls": "Weakening",
+    "cls": "Lagging",
     "rank": 4,
-    "rel1": -0.64,
-    "rel20": -0.37,
-    "abs20": 1.8
+    "rel1": 0.09,
+    "rel20": -1.3,
+    "abs20": 1.94
    },
    {
     "sym": "XLY",
     "cls": "Weakening",
     "rank": 5,
-    "rel1": -0.52,
-    "rel20": -1.58,
-    "abs20": 0.57
+    "rel1": -0.26,
+    "rel20": -1.93,
+    "abs20": 1.29
    },
    {
     "sym": "XLRE",
     "cls": "Weakening",
     "rank": 6,
-    "rel1": 0.12,
-    "rel20": 0.53,
-    "abs20": 2.72
+    "rel1": 0.4,
+    "rel20": -0.29,
+    "abs20": 2.99
    },
    {
     "sym": "XLF",
     "cls": "Weakening",
     "rank": 7,
-    "rel1": -0.3,
-    "rel20": -3.16,
-    "abs20": -1.05
+    "rel1": 0.25,
+    "rel20": -3.88,
+    "abs20": -0.73
    },
    {
     "sym": "XLU",
     "cls": "Weakening",
     "rank": 8,
-    "rel1": -0.18,
-    "rel20": -2.24,
-    "abs20": -0.12
+    "rel1": -0.0,
+    "rel20": -3.0,
+    "abs20": 0.18
    },
    {
     "sym": "XLV",
     "cls": "Weakening",
     "rank": 9,
-    "rel1": -0.1,
-    "rel20": -4.76,
-    "abs20": -2.69
+    "rel1": 0.17,
+    "rel20": -4.34,
+    "abs20": -1.2
    },
    {
     "sym": "XLB",
     "cls": "Weakening",
     "rank": 10,
-    "rel1": 0.07,
-    "rel20": -3.81,
-    "abs20": -1.71
+    "rel1": 0.06,
+    "rel20": -5.98,
+    "abs20": -2.89
    },
    {
     "sym": "XLP",
     "cls": "Weakening",
     "rank": 11,
-    "rel1": -0.32,
-    "rel20": -5.87,
-    "abs20": -3.82
+    "rel1": -0.06,
+    "rel20": -6.63,
+    "abs20": -3.56
    }
   ],
   "regime": {
@@ -788,12 +791,11 @@
    "acc_days": 4,
    "rally_day": 7,
    "ftd_today": false,
-   "generated": "2026-12-24 14:11 ET",
+   "generated": "2026-12-24 17:02 ET",
    "vol_status": "PASS",
    "credit": "PASS, lagged (HY OAS 3.55% at FRED obs 2"
   },
   "spx_spark": [
-   7503.85,
    7482.71,
    7543.64,
    7575.39,
@@ -912,20 +914,20 @@
    7301.33,
    7349.16,
    7318.07,
-   7378.44
+   7378.44,
+   7430.93
   ],
   "sources": {
-   "rmi": "RMI published snapshot 2026-12-23 (data.json + csv/)",
+   "rmi": "RMI published snapshot 2026-12-24 (data.json + csv/)",
    "mi": "market_intel/2026-12-24/regime.json"
   },
   "rmi_breadth": {
-   "above20": 49.5,
-   "above50": 45.1,
-   "above200": 54.7,
-   "net_new_highs": 3.0,
-   "daily_ad": 483.0,
+   "above20": 62.4,
+   "above50": 52.3,
+   "above200": 58.2,
+   "net_new_highs": 28.0,
+   "daily_ad": 1031.0,
    "above50_spark": [
-    20.9,
     22.9,
     24.6,
     26.8,
@@ -984,10 +986,10 @@
     41.7,
     41.7,
     40.1,
-    45.1
+    45.1,
+    52.3
    ],
    "above200_spark": [
-    40.5,
     41.1,
     42.5,
     43.5,
@@ -1046,7 +1048,8 @@
     50.1,
     51.5,
     52.7,
-    54.7
+    54.7,
+    58.2
    ],
    "src": "S&P 500 % above 20/50/200-day (S5TW/S5FI/S5TH); NYSE A-D (ADDN); NYSE new highs minus lows (HIGN-LOWN)"
   }
@@ -3407,7 +3410,7 @@
    "name": "Market Intelligence",
    "status": "ok",
    "detail": "NEUTRAL/MODERATE",
-   "at": "2:11 PM ET"
+   "at": "5:02 PM ET"
   },
   {
    "name": "Technical Setups",
@@ -3425,7 +3428,7 @@
    "name": "Weinstein shadow",
    "status": "warn",
    "detail": "Run OK",
-   "at": "4:37 PM ET"
+   "at": "6:35 PM ET"
   },
   {
    "name": "Deepvue watchlist sync",
@@ -3442,7 +3445,7 @@
   "sessions_elapsed": 12,
   "runs_planned": 21,
   "last_result": "OK",
-  "last_run": "4:37 PM ET",
+  "last_run": "6:35 PM ET",
   "candidates": 97,
   "s2_pct": 37.99,
   "note": "Shadow only. The Jan 8 review covers reliability and preliminary results, not proof of an edge."
