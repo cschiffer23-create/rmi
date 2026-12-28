@@ -1,29 +1,28 @@
 {
  "schema": "ff-dashboard/v2",
- "date": "2026-12-24",
- "generated_at": "2026-12-24T18:58:29-05:00",
- "updated_label": "Dec 24, 6:58 PM ET",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T18:43:48-05:00",
+ "updated_label": "Dec 28, 6:43 PM ET",
  "stage": "final",
  "stage_note": null,
  "data_note": "Research only. Not investment advice. No trades or alerts.",
  "market": {
-  "rmi_session": "2026-12-24",
+  "rmi_session": "2026-12-28",
   "rmi_stale": false,
   "indices": [
    {
     "key": "SPX",
     "label": "S&P 500",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale": false,
-    "close": 7430.93,
-    "d1": 0.71,
-    "d5": 3.26,
-    "d20": 3.45,
-    "vs50": 0.34,
-    "vs200": 0.54,
-    "rsi": 57.1,
+    "close": 7418.97,
+    "d1": -0.16,
+    "d5": 1.61,
+    "d20": 1.66,
+    "vs50": 0.27,
+    "vs200": 0.32,
+    "rsi": 56.4,
     "spark": [
-     7666.45,
      7722.72,
      7773.95,
      7818.93,
@@ -82,23 +81,23 @@
      7349.16,
      7318.07,
      7378.44,
-     7430.93
+     7430.93,
+     7418.97
     ]
    },
    {
     "key": "QQQ",
     "label": "Nasdaq 100 (QQQ)",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale": false,
-    "close": 680.84,
-    "d1": 0.53,
-    "d5": 2.02,
-    "d20": 7.4,
-    "vs50": 1.19,
-    "vs200": -1.12,
-    "rsi": 56.6,
+    "close": 678.67,
+    "d1": -0.32,
+    "d5": 0.11,
+    "d20": 4.25,
+    "vs50": 1.01,
+    "vs200": -1.49,
+    "rsi": 55.7,
     "spark": [
-     742.03,
      749.58,
      756.2,
      759.66,
@@ -157,23 +156,23 @@
      677.99,
      669.19,
      677.26,
-     680.84
+     680.84,
+     678.67
     ]
    },
    {
     "key": "IWM",
     "label": "Russell 2000 (IWM)",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale": false,
-    "close": 268.07,
-    "d1": 0.49,
-    "d5": 1.19,
-    "d20": -0.3,
-    "vs50": -1.57,
-    "vs200": -4.39,
-    "rsi": 49.3,
+    "close": 267.21,
+    "d1": -0.32,
+    "d5": 0.15,
+    "d20": -2.4,
+    "vs50": -1.83,
+    "vs200": -4.73,
+    "rsi": 48.1,
     "spark": [
-     279.02,
      281.52,
      283.38,
      281.34,
@@ -232,23 +231,23 @@
      267.59,
      265.58,
      266.77,
-     268.07
+     268.07,
+     267.21
     ]
    },
    {
     "key": "DJIA",
     "label": "Dow",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale": false,
-    "close": 50539.15,
-    "d1": 0.86,
-    "d5": 3.2,
-    "d20": 0.71,
-    "vs50": -0.82,
-    "vs200": -0.67,
-    "rsi": 54.0,
+    "close": 50481.92,
+    "d1": -0.11,
+    "d5": 1.83,
+    "d20": -0.58,
+    "vs50": -0.87,
+    "vs200": -0.82,
+    "rsi": 53.5,
     "spark": [
-     50926.56,
      51176.96,
      51267.9,
      51521.28,
@@ -307,23 +306,23 @@
      49799.83,
      49781.23,
      50106.46,
-     50539.15
+     50539.15,
+     50481.92
     ]
    },
    {
     "key": "RSP",
     "label": "Equal-wt S&P (RSP)",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale": false,
-    "close": 217.85,
-    "d1": 0.83,
-    "d5": 2.48,
-    "d20": 0.98,
-    "vs50": 0.64,
-    "vs200": 3.37,
-    "rsi": 56.1,
+    "close": 217.72,
+    "d1": -0.06,
+    "d5": 1.25,
+    "d20": -0.3,
+    "vs50": 0.55,
+    "vs200": 3.25,
+    "rsi": 55.7,
     "spark": [
-     209.0,
      209.73,
      211.12,
      212.33,
@@ -382,23 +381,23 @@
      214.79,
      214.52,
      216.06,
-     217.85
+     217.85,
+     217.72
     ]
    },
    {
     "key": "SMH",
     "label": "Semis (SMH)",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "stale": false,
-    "close": 448.65,
-    "d1": -0.67,
-    "d5": -4.19,
-    "d20": 6.2,
-    "vs50": -5.94,
-    "vs200": -15.24,
-    "rsi": 48.7,
+    "close": 451.88,
+    "d1": 0.72,
+    "d5": -3.98,
+    "d20": 2.69,
+    "vs50": -4.84,
+    "vs200": -14.68,
+    "rsi": 49.5,
     "spark": [
-     617.81,
      630.6,
      633.9,
      632.5,
@@ -457,25 +456,25 @@
      465.93,
      443.85,
      451.68,
-     448.65
+     448.65,
+     451.88
     ]
    }
   ],
   "health": {
-   "score": 56.3,
+   "score": 55.7,
    "regime": "Neutral",
    "banner": "Mixed conditions",
    "structural": "TRANSITION / MIXED",
    "credit": "STRESS",
    "deltas": {
-    "d1": 5.36,
-    "d5": 15.13,
-    "d10": 8.83,
-    "d20": -0.79
+    "d1": -0.65,
+    "d5": 9.25,
+    "d10": 9.85,
+    "d20": -7.41
    },
    "method": "SBD_V6",
    "spark": [
-    33.0,
     37.3,
     39.0,
     42.4,
@@ -534,10 +533,10 @@
     46.9,
     48.0,
     50.9,
-    56.3
+    56.3,
+    55.7
    ],
    "spark_dates": [
-    "2026-10-01",
     "2026-10-02",
     "2026-10-05",
     "2026-10-06",
@@ -596,10 +595,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-28"
    ],
    "alerts": [
-    "shortTermThrust",
     "concentration"
    ],
    "table": {
@@ -609,8 +608,8 @@
     "breadth50Regime": "Healthy",
     "tacticalRegime": "Healthy",
     "highsLowsTrend": "Improving",
-    "dailyADText": "Advancers led",
-    "dailyADTrend": "Improving",
+    "dailyADText": "",
+    "dailyADTrend": "Weakening",
     "cumADRegime": "Confirming",
     "cumADTrend": "Improving",
     "rspSpyRegime": "Concentrated",
@@ -620,14 +619,14 @@
    }
   },
   "breadth": {
-   "above21": 62.8,
-   "above50": 54.3,
-   "above200": 59.6,
-   "above50_5d": 36.0,
-   "above50_21d": 55.7,
-   "adv": 437,
-   "dec": 60,
-   "nh": 14,
+   "above21": 64.6,
+   "above50": 53.3,
+   "above200": 60.6,
+   "above50_5d": 42.7,
+   "above50_21d": 59.4,
+   "adv": 242,
+   "dec": 254,
+   "nh": 10,
    "nl": 0,
    "n": 497,
    "src": "Market Intelligence: S&P 500 members (497 names)"
@@ -635,50 +634,50 @@
   "risk": [
    {
     "label": "VIX",
-    "value": 14.82,
-    "d1": -5.48,
-    "date": "2026-12-24",
+    "value": 15.43,
+    "d1": 4.12,
+    "date": "2026-12-28",
     "stale": false
    },
    {
     "label": "VIX / VIX3M",
-    "value": 0.82,
+    "value": 0.79,
     "d1": null,
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "stale": true
    },
    {
     "label": "Dollar (DXY)",
-    "value": 106.12,
-    "d1": -0.22,
-    "date": "2026-12-24",
+    "value": 106.42,
+    "d1": 0.28,
+    "date": "2026-12-28",
     "stale": false
    },
    {
     "label": "RSP/SPY",
     "value": null,
-    "d1": 0.04,
-    "d20": -2.23,
-    "vs50": 0.36,
-    "date": "2026-12-24",
+    "d1": 0.16,
+    "d20": -1.69,
+    "vs50": 0.41,
+    "date": "2026-12-28",
     "stale": false
    },
    {
     "label": "IWM/SPY",
     "value": null,
-    "d1": -0.3,
-    "d20": -3.47,
-    "vs50": -1.82,
-    "date": "2026-12-24",
+    "d1": -0.1,
+    "d20": -3.76,
+    "vs50": -1.94,
+    "date": "2026-12-28",
     "stale": false
    },
    {
     "label": "HYG/IEF",
     "value": null,
-    "d1": 0.25,
-    "d20": 1.27,
-    "vs50": -0.05,
-    "date": "2026-12-24",
+    "d1": -0.09,
+    "d20": 0.61,
+    "vs50": -0.12,
+    "date": "2026-12-28",
     "stale": false
    }
   ],
@@ -687,89 +686,89 @@
     "sym": "XLC",
     "cls": "Leading",
     "rank": 1,
-    "rel1": 0.42,
-    "rel20": 8.44,
-    "abs20": 12.0
+    "rel1": -0.65,
+    "rel20": 7.35,
+    "abs20": 8.86
    },
    {
     "sym": "XLI",
     "cls": "Weakening",
     "rank": 2,
-    "rel1": -0.14,
-    "rel20": 0.81,
-    "abs20": 4.12
+    "rel1": 0.22,
+    "rel20": 1.05,
+    "abs20": 2.48
+   },
+   {
+    "sym": "XLE",
+    "cls": "Improving",
+    "rank": 3,
+    "rel1": 0.58,
+    "rel20": -0.38,
+    "abs20": 1.02
    },
    {
     "sym": "XLK",
     "cls": "Improving",
-    "rank": 3,
-    "rel1": -0.34,
-    "rel20": 4.14,
-    "abs20": 7.56
-   },
-   {
-    "sym": "XLE",
-    "cls": "Lagging",
     "rank": 4,
     "rel1": 0.09,
-    "rel20": -1.3,
-    "abs20": 1.94
-   },
-   {
-    "sym": "XLY",
-    "cls": "Weakening",
-    "rank": 5,
-    "rel1": -0.26,
-    "rel20": -1.93,
-    "abs20": 1.29
+    "rel20": 3.04,
+    "abs20": 4.49
    },
    {
     "sym": "XLRE",
     "cls": "Weakening",
-    "rank": 6,
-    "rel1": 0.4,
-    "rel20": -0.29,
-    "abs20": 2.99
-   },
-   {
-    "sym": "XLF",
-    "cls": "Weakening",
-    "rank": 7,
+    "rank": 5,
     "rel1": 0.25,
-    "rel20": -3.88,
-    "abs20": -0.73
+    "rel20": 0.93,
+    "abs20": 2.36
    },
    {
     "sym": "XLU",
     "cls": "Weakening",
+    "rank": 6,
+    "rel1": 0.09,
+    "rel20": -1.61,
+    "abs20": -0.23
+   },
+   {
+    "sym": "XLY",
+    "cls": "Weakening",
+    "rank": 7,
+    "rel1": -0.2,
+    "rel20": -2.59,
+    "abs20": -1.22
+   },
+   {
+    "sym": "XLF",
+    "cls": "Weakening",
     "rank": 8,
-    "rel1": -0.0,
-    "rel20": -3.0,
-    "abs20": 0.18
+    "rel1": 0.01,
+    "rel20": -3.42,
+    "abs20": -2.06
    },
    {
     "sym": "XLV",
     "cls": "Weakening",
     "rank": 9,
-    "rel1": 0.17,
-    "rel20": -4.34,
-    "abs20": -1.2
+    "rel1": 0.15,
+    "rel20": -2.91,
+    "abs20": -1.55
    },
    {
     "sym": "XLB",
     "cls": "Weakening",
     "rank": 10,
-    "rel1": 0.06,
-    "rel20": -5.98,
-    "abs20": -2.89
+    "rel1": 0.51,
+    "rel20": -5.7,
+    "abs20": -4.37
    },
    {
     "sym": "XLP",
     "cls": "Weakening",
     "rank": 11,
-    "rel1": -0.06,
-    "rel20": -6.63,
-    "abs20": -3.56
+    "rel1": 0.54,
+    "rel20": -5.0,
+    "abs20": -3.66
    }
   ],
   "regime": {
@@ -787,16 +786,15 @@
     "sentiment": "PASS",
     "put_call": "unavailable"
    },
-   "dist_days": 3,
+   "dist_days": 2,
    "acc_days": 4,
-   "rally_day": 7,
+   "rally_day": 8,
    "ftd_today": false,
-   "generated": "2026-12-24 17:02 ET",
+   "generated": "2026-12-28 17:01 ET",
    "vol_status": "PASS",
-   "credit": "PASS, lagged (HY OAS 3.55% at FRED obs 2"
+   "credit": "PASS, lagged (HY OAS 3.53% at FRED obs 2"
   },
   "spx_spark": [
-   7482.71,
    7543.64,
    7575.39,
    7515.34,
@@ -915,20 +913,20 @@
    7349.16,
    7318.07,
    7378.44,
-   7430.93
+   7430.93,
+   7418.97
   ],
   "sources": {
-   "rmi": "RMI published snapshot 2026-12-24 (data.json + csv/)",
-   "mi": "market_intel/2026-12-24/regime.json"
+   "rmi": "RMI published snapshot 2026-12-28 (data.json + csv/)",
+   "mi": "market_intel/2026-12-28/regime.json"
   },
   "rmi_breadth": {
-   "above20": 62.4,
-   "above50": 52.3,
-   "above200": 58.2,
-   "net_new_highs": 28.0,
-   "daily_ad": 1031.0,
+   "above20": 65.6,
+   "above50": 51.7,
+   "above200": 58.4,
+   "net_new_highs": 7.0,
+   "daily_ad": -177.0,
    "above50_spark": [
-    22.9,
     24.6,
     26.8,
     29.5,
@@ -987,10 +985,10 @@
     41.7,
     40.1,
     45.1,
-    52.3
+    52.3,
+    51.7
    ],
    "above200_spark": [
-    41.1,
     42.5,
     43.5,
     46.8,
@@ -1049,107 +1047,47 @@
     51.5,
     52.7,
     54.7,
-    58.2
+    58.2,
+    58.4
    ],
    "src": "S&P 500 % above 20/50/200-day (S5TW/S5FI/S5TH); NYSE A-D (ADDN); NYSE new highs minus lows (HIGN-LOWN)"
   }
  },
  "brief": {
   "status": "final",
-  "built": "2026-12-24 4:28 PM ET",
+  "built": "2026-12-28 6:23 PM ET",
   "call": "NO TRADE",
   "caveats": [
    "Call: NO TRADE. Nothing is GO; every name is research watch only.",
-   "Buy Point Now = Equity Tier A only (2 today). 10 other breakouts are technical only, not CANSLIM-validated."
+   "Buy Point Now = Equity Tier A only (0 today). 6 other breakouts are technical only, not CANSLIM-validated."
   ],
   "regime_line": null,
-  "ftd": "No FTD: Nasdaq Composite +0.63% to 25,187.15, below the +1.25% threshold (QQQE volume 138,727 vs prior 147,700 (-6.1%, lower; MI 2026-12-24 volume_proxies, Yahoo daily bars; early-close shortened 1:00 PM ET session, preliminary)). ^IXIC Yahoo volume 5.94B vs 7.24B (reference only; early-close shortened session, preliminary). Market Intelligence counts Dec 24 as day 7 of an S&P rally attempt from the 12-15 low (MI: no FTD today); context only. Regime is NEUTRAL (partial: false); FTD flag does not change GO or the five checks.",
+  "ftd": "No FTD: Nasdaq Composite -0.38% to 25,090.63, below the +1.25% threshold (QQQE volume 441,851 vs prior 139,200 (+217.4%, higher; MI 2026-12-28 volume_proxies, Yahoo daily bars; Dec 28 full session (preliminary) vs the Dec 24 1:00 PM ET early-close shortened session, not like-for-like)). ^IXIC Yahoo volume 7.14B vs 6.35B (reference only; Dec 28 preliminary; Dec 24 was an early-close shortened session). Market Intelligence counts Dec 28 as day 8 of an S&P rally attempt from the 12-15 low (MI: no FTD today); context only. Regime is NEUTRAL (partial: false); FTD flag does not change GO or the five checks.",
   "qa": "self-QA only"
  },
  "buy_point_now": {
   "rule": "Equity Tier A (CANSLIM-validated) + valid pivot, close 0-5% above, breakout on >=1.4x 50-day volume within 5 sessions",
-  "count": 2,
-  "items": [
-   {
-    "symbol": "AVPT",
-    "pivot": 18.99,
-    "pivot_date": "2026-12-08",
-    "close": 19.0,
-    "pct_above_pivot": 0.05,
-    "breakout_date": "2026-12-18",
-    "volume_ratio": 1.56,
-    "volume_confirmed": true,
-    "at_buy_point": true,
-    "invalidation": 17.06,
-    "risk_pct": 10.2,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "FLAG",
-    "pct_from_high": -3.1,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "equity_tier": "A",
-    "rs3": 92.0,
-    "name": "AvePoint, Inc.",
-    "chart": {
-     "src": "charts/2026-12-24/AVPT.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    }
-   },
-   {
-    "symbol": "PRG",
-    "pivot": 45.54,
-    "pivot_date": "2026-12-04",
-    "close": 46.03,
-    "pct_above_pivot": 1.08,
-    "breakout_date": "2026-12-18",
-    "volume_ratio": 1.5,
-    "volume_confirmed": true,
-    "at_buy_point": true,
-    "invalidation": 36.69,
-    "risk_pct": 20.3,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "FLAG",
-    "pct_from_high": -3.6,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "equity_tier": "A",
-    "rs3": 95.0,
-    "name": "PROG Holdings, Inc.",
-    "chart": {
-     "src": "charts/2026-12-24/PRG.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    }
-   }
-  ]
+  "count": 0,
+  "items": []
  },
  "technical_breakouts": {
-  "count": 10,
+  "count": 6,
   "items": [
    {
     "symbol": "JOYY",
-    "pivot": 85.15,
-    "pivot_date": "2026-10-20",
-    "close": 86.96,
-    "pct_above_pivot": 2.13,
+    "pivot": 84.61,
+    "pivot_date": "2026-12-14",
+    "close": 85.11,
+    "pct_above_pivot": 0.59,
     "breakout_date": "2026-12-21",
     "volume_ratio": 2.75,
     "volume_confirmed": true,
     "at_buy_point": true,
-    "invalidation": 72.06,
-    "risk_pct": 17.1,
+    "invalidation": 79.66,
+    "risk_pct": 6.4,
     "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "FLAG",
-    "pct_from_high": -1.0,
+    "freshness": "PASS",
+    "pct_from_high": -3.1,
     "equity": {
      "code": "UNV",
      "tag": "Ungraded",
@@ -1157,100 +1095,10 @@
      "color": "yellow"
     },
     "equity_tier": "UNVERIFIED",
-    "rs3": 86.0,
+    "rs3": 80.0,
     "name": "JOYY, Inc. Sponsored ADR Class A",
     "chart": {
-     "src": "charts/2026-12-24/JOYY.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    }
-   },
-   {
-    "symbol": "AMRZ",
-    "pivot": 44.65,
-    "pivot_date": "2026-11-05",
-    "close": 45.77,
-    "pct_above_pivot": 2.51,
-    "breakout_date": "2026-12-22",
-    "volume_ratio": 1.97,
-    "volume_confirmed": true,
-    "at_buy_point": true,
-    "invalidation": 39.04,
-    "risk_pct": 14.7,
-    "setup": "Power consolidation",
-    "freshness": "PASS",
-    "pct_from_high": -30.6,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 88.0,
-    "name": "Amrize AG",
-    "chart": {
-     "src": "charts/2026-12-24/AMRZ.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    }
-   },
-   {
-    "symbol": "PBA",
-    "pivot": 51.18,
-    "pivot_date": "2026-12-18",
-    "close": 52.54,
-    "pct_above_pivot": 2.66,
-    "breakout_date": "2026-12-21",
-    "volume_ratio": 1.94,
-    "volume_confirmed": true,
-    "at_buy_point": true,
-    "invalidation": 48.5,
-    "risk_pct": 7.7,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "PASS",
-    "pct_from_high": -0.1,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 84.0,
-    "name": "Pembina Pipeline Corporation",
-    "chart": {
-     "src": "charts/2026-12-24/PBA.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    }
-   },
-   {
-    "symbol": "TAC",
-    "pivot": 15.17,
-    "pivot_date": "2026-12-18",
-    "close": 15.59,
-    "pct_above_pivot": 2.77,
-    "breakout_date": "2026-12-21",
-    "volume_ratio": 2.86,
-    "volume_confirmed": true,
-    "at_buy_point": true,
-    "invalidation": 13.96,
-    "risk_pct": 10.5,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "PASS",
-    "pct_from_high": -0.6,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 94.0,
-    "name": "TransAlta Corporation",
-    "chart": {
-     "src": "charts/2026-12-24/TAC.png",
+     "src": "charts/2026-12-28/JOYY.png",
      "label": "Deepvue daily",
      "source": "deepvue"
     }
@@ -1259,17 +1107,17 @@
     "symbol": "OOMA",
     "pivot": 25.02,
     "pivot_date": "2026-12-18",
-    "close": 25.76,
-    "pct_above_pivot": 2.94,
+    "close": 25.32,
+    "pct_above_pivot": 1.18,
     "breakout_date": "2026-12-22",
     "volume_ratio": 1.83,
     "volume_confirmed": true,
     "at_buy_point": true,
     "invalidation": 19.68,
-    "risk_pct": 23.6,
+    "risk_pct": 22.3,
     "setup": "VCP / cup with handle (cup with handle)",
     "freshness": "PASS",
-    "pct_from_high": -2.6,
+    "pct_from_high": -4.3,
     "equity": {
      "code": "UNV",
      "tag": "Ungraded",
@@ -1280,116 +1128,26 @@
     "rs3": 95.0,
     "name": "Ooma, Inc.",
     "chart": {
-     "src": "charts/2026-12-24/OOMA.png",
+     "src": "charts/2026-12-28/OOMA.png",
      "label": "Deepvue daily",
      "source": "deepvue"
     }
    },
    {
-    "symbol": "WTW",
-    "pivot": 344.91,
-    "pivot_date": "2026-11-05",
-    "close": 355.69,
-    "pct_above_pivot": 3.13,
-    "breakout_date": "2026-12-18",
-    "volume_ratio": 1.83,
+    "symbol": "BUG",
+    "pivot": 60.56,
+    "pivot_date": "2026-12-18",
+    "close": 61.53,
+    "pct_above_pivot": 1.6,
+    "breakout_date": "2026-12-23",
+    "volume_ratio": 1.62,
     "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 311.35,
-    "risk_pct": 12.5,
-    "setup": "Flat base",
-    "freshness": "FLAG",
-    "pct_from_high": -1.7,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 84.0,
-    "name": "Willis Towers Watson Public Limited Company",
-    "chart": {
-     "src": "charts/2026-12-24/WTW.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    }
-   },
-   {
-    "symbol": "CASY",
-    "pivot": 756.99,
-    "pivot_date": "2026-12-10",
-    "close": 783.73,
-    "pct_above_pivot": 3.53,
-    "breakout_date": "2026-12-18",
-    "volume_ratio": 2.02,
-    "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 672.88,
-    "risk_pct": 14.1,
-    "setup": "Power consolidation",
-    "freshness": "FLAG",
-    "pct_from_high": -15.5,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 92.0,
-    "name": "Casey's General Stores, Inc.",
-    "chart": {
-     "src": "charts/2026-12-24/CASY.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    }
-   },
-   {
-    "symbol": "SLDE",
-    "pivot": 25.65,
-    "pivot_date": "2026-11-23",
-    "close": 26.65,
-    "pct_above_pivot": 3.9,
-    "breakout_date": "2026-12-18",
-    "volume_ratio": 1.68,
-    "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 23.27,
-    "risk_pct": 12.7,
-    "setup": "Three-weeks-tight",
-    "freshness": "FLAG",
-    "pct_from_high": -8.6,
-    "equity": {
-     "code": "RS",
-     "tag": "RS below gate",
-     "reason": "RS 3M 78",
-     "color": "red"
-    },
-    "equity_tier": "OUT_OF_SCOPE_RS",
-    "rs3": 78.0,
-    "name": "Slide Insurance Holdings, Inc. Common Stock",
-    "chart": {
-     "src": "charts/2026-12-24/SLDE.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    }
-   },
-   {
-    "symbol": "RBLX",
-    "pivot": 74.37,
-    "pivot_date": "2026-12-14",
-    "close": 77.61,
-    "pct_above_pivot": 4.36,
-    "breakout_date": "2026-12-21",
-    "volume_ratio": 1.87,
-    "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 67.69,
-    "risk_pct": 12.8,
+    "at_buy_point": true,
+    "invalidation": 52.36,
+    "risk_pct": 14.9,
     "setup": "VCP / cup with handle (cup with handle)",
     "freshness": "PASS",
-    "pct_from_high": -14.8,
+    "pct_from_high": -0.5,
     "equity": {
      "code": "UNV",
      "tag": "Ungraded",
@@ -1397,29 +1155,29 @@
      "color": "yellow"
     },
     "equity_tier": "UNVERIFIED",
-    "rs3": 97.0,
-    "name": "Roblox Corporation",
+    "rs3": 98.0,
+    "name": "Global X - Cybersecurity ETF",
     "chart": {
-     "src": "charts/2026-12-24/RBLX.png",
+     "src": "charts/2026-12-28/BUG.png",
      "label": "Deepvue daily",
      "source": "deepvue"
     }
    },
    {
-    "symbol": "THC",
-    "pivot": 295.97,
-    "pivot_date": "2026-11-16",
-    "close": 310.7,
-    "pct_above_pivot": 4.98,
-    "breakout_date": "2026-12-18",
-    "volume_ratio": 3.14,
+    "symbol": "TAC",
+    "pivot": 15.17,
+    "pivot_date": "2026-12-18",
+    "close": 15.48,
+    "pct_above_pivot": 2.04,
+    "breakout_date": "2026-12-21",
+    "volume_ratio": 2.86,
     "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 259.37,
-    "risk_pct": 16.5,
+    "at_buy_point": true,
+    "invalidation": 13.96,
+    "risk_pct": 9.8,
     "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "FLAG",
-    "pct_from_high": -1.5,
+    "freshness": "PASS",
+    "pct_from_high": -1.3,
     "equity": {
      "code": "UNV",
      "tag": "Ungraded",
@@ -1427,10 +1185,70 @@
      "color": "yellow"
     },
     "equity_tier": "UNVERIFIED",
-    "rs3": 89.0,
-    "name": "Tenet Healthcare Corporation",
+    "rs3": 93.0,
+    "name": "TransAlta Corporation",
     "chart": {
-     "src": "charts/2026-12-24/THC.png",
+     "src": "charts/2026-12-28/TAC.png",
+     "label": "Deepvue daily",
+     "source": "deepvue"
+    }
+   },
+   {
+    "symbol": "AMRZ",
+    "pivot": 44.65,
+    "pivot_date": "2026-11-05",
+    "close": 45.67,
+    "pct_above_pivot": 2.28,
+    "breakout_date": "2026-12-22",
+    "volume_ratio": 1.97,
+    "volume_confirmed": true,
+    "at_buy_point": true,
+    "invalidation": 39.04,
+    "risk_pct": 14.5,
+    "setup": "Power consolidation",
+    "freshness": "PASS",
+    "pct_from_high": -30.7,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 86.0,
+    "name": "Amrize AG",
+    "chart": {
+     "src": "charts/2026-12-28/AMRZ.png",
+     "label": "Deepvue daily",
+     "source": "deepvue"
+    }
+   },
+   {
+    "symbol": "PBA",
+    "pivot": 51.18,
+    "pivot_date": "2026-12-18",
+    "close": 52.47,
+    "pct_above_pivot": 2.52,
+    "breakout_date": "2026-12-21",
+    "volume_ratio": 1.94,
+    "volume_confirmed": true,
+    "at_buy_point": true,
+    "invalidation": 48.5,
+    "risk_pct": 7.6,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "freshness": "PASS",
+    "pct_from_high": -0.7,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 83.0,
+    "name": "Pembina Pipeline Corporation",
+    "chart": {
+     "src": "charts/2026-12-28/PBA.png",
      "label": "Deepvue daily",
      "source": "deepvue"
     }
@@ -1439,48 +1257,21 @@
   "note": "Same breakout rule, but not CANSLIM-validated. Technical only."
  },
  "canslim_approaching": {
-  "count": 20,
+  "count": 17,
   "items": [
-   {
-    "symbol": "HNGE",
-    "name": "Hinge Health, Inc.",
-    "state": "DEVELOPING",
-    "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
-    "pivot": 126.4,
-    "close": 131.26,
-    "pct_vs_pivot": 3.84,
-    "invalidation": 103.07,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 93.0,
-    "earnings": "2027-02-09",
-    "earn_days": 30,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/HNGE.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
    {
     "symbol": "UI",
     "name": "Ubiquiti Inc.",
     "state": "DEVELOPING",
     "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
     "pivot": 814.7,
-    "close": 842.15,
-    "pct_vs_pivot": 3.37,
+    "close": 844.75,
+    "pct_vs_pivot": 3.69,
     "invalidation": 714.73,
     "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 96.0,
+    "rs3": 97.0,
     "earnings": "2027-02-05",
-    "earn_days": 28,
+    "earn_days": 27,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1488,7 +1279,7 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/UI.png",
+     "src": "charts/2026-12-28/UI.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1501,13 +1292,13 @@
     "state": "DEVELOPING",
     "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
     "pivot": 44.73,
-    "close": 46.05,
-    "pct_vs_pivot": 2.95,
+    "close": 46.3,
+    "pct_vs_pivot": 3.51,
     "invalidation": 36.47,
     "setup": "VCP / cup with handle (cup with handle)",
     "rs3": 98.0,
     "earnings": "2027-02-03",
-    "earn_days": 26,
+    "earn_days": 25,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1515,7 +1306,7 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/ATEN.png",
+     "src": "charts/2026-12-28/ATEN.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1523,18 +1314,18 @@
     "volume_ratio": null
    },
    {
-    "symbol": "FIGS",
-    "name": "FIGS, Inc.",
+    "symbol": "PLMR",
+    "name": "Palomar Holdings, Inc.",
     "state": "DEVELOPING",
     "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
-    "pivot": 22.53,
-    "close": 23.05,
-    "pct_vs_pivot": 2.31,
-    "invalidation": 20.87,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 95.0,
-    "earnings": "2027-02-25",
-    "earn_days": 41,
+    "pivot": 174.0,
+    "close": 177.35,
+    "pct_vs_pivot": 1.93,
+    "invalidation": 156.7,
+    "setup": "Flat base",
+    "rs3": 94.0,
+    "earnings": "2027-02-11",
+    "earn_days": 31,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1542,7 +1333,7 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/FIGS.png",
+     "src": "charts/2026-12-28/PLMR.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1555,13 +1346,13 @@
     "state": "DEVELOPING",
     "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
     "pivot": 67.22,
-    "close": 68.72,
-    "pct_vs_pivot": 2.23,
+    "close": 68.47,
+    "pct_vs_pivot": 1.86,
     "invalidation": 64.71,
     "setup": "Three-weeks-tight",
     "rs3": 83.0,
     "earnings": "2027-02-11",
-    "earn_days": 32,
+    "earn_days": 31,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1569,88 +1360,7 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/VMRK.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "GEN",
-    "name": "Gen Digital Inc.",
-    "state": "DEVELOPING",
-    "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
-    "pivot": 32.46,
-    "close": 32.82,
-    "pct_vs_pivot": 1.11,
-    "invalidation": 28.88,
-    "setup": "Flat base",
-    "rs3": 95.0,
-    "earnings": "2027-02-04",
-    "earn_days": 27,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/GEN.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "PRG",
-    "name": "PROG Holdings, Inc.",
-    "state": "TRIGGERED",
-    "bp_tier": "BUY_POINT_NOW",
-    "pivot": 45.54,
-    "close": 46.03,
-    "pct_vs_pivot": 1.08,
-    "invalidation": 36.69,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 95.0,
-    "earnings": "2027-02-24",
-    "earn_days": 40,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/PRG.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "PLMR",
-    "name": "Palomar Holdings, Inc.",
-    "state": "DEVELOPING",
-    "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
-    "pivot": 174.0,
-    "close": 175.26,
-    "pct_vs_pivot": 0.72,
-    "invalidation": 156.7,
-    "setup": "Flat base",
-    "rs3": 93.0,
-    "earnings": "2027-02-11",
-    "earn_days": 32,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/PLMR.png",
+     "src": "charts/2026-12-28/VMRK.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1663,12 +1373,66 @@
     "state": "DEVELOPING",
     "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
     "pivot": 22.07,
-    "close": 22.22,
-    "pct_vs_pivot": 0.68,
+    "close": 22.44,
+    "pct_vs_pivot": 1.68,
     "invalidation": 21.63,
     "setup": "First or second pullback to the 10-week",
-    "rs3": 87.0,
+    "rs3": 88.0,
     "earnings": "2027-02-23",
+    "earn_days": 38,
+    "equity": {
+     "code": "A",
+     "tag": "CANSLIM Tier A",
+     "reason": null,
+     "color": "green"
+    },
+    "chart": {
+     "src": "charts/2026-12-28/FLYW.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    },
+    "breakout_date": null,
+    "volume_ratio": null
+   },
+   {
+    "symbol": "GEN",
+    "name": "Gen Digital Inc.",
+    "state": "DEVELOPING",
+    "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
+    "pivot": 32.46,
+    "close": 32.56,
+    "pct_vs_pivot": 0.31,
+    "invalidation": 28.88,
+    "setup": "Flat base",
+    "rs3": 94.0,
+    "earnings": "2027-02-04",
+    "earn_days": 26,
+    "equity": {
+     "code": "A",
+     "tag": "CANSLIM Tier A",
+     "reason": null,
+     "color": "green"
+    },
+    "chart": {
+     "src": "charts/2026-12-28/GEN.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    },
+    "breakout_date": null,
+    "volume_ratio": null
+   },
+   {
+    "symbol": "PRG",
+    "name": "PROG Holdings, Inc.",
+    "state": "DEVELOPING",
+    "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
+    "pivot": 46.16,
+    "close": 46.21,
+    "pct_vs_pivot": 0.11,
+    "invalidation": 42.36,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "rs3": 95.0,
+    "earnings": "2027-02-24",
     "earn_days": 39,
     "equity": {
      "code": "A",
@@ -1677,7 +1441,7 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/FLYW.png",
+     "src": "charts/2026-12-28/PRG.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1687,16 +1451,16 @@
    {
     "symbol": "CDW",
     "name": "CDW Corporation",
-    "state": "DEVELOPING",
-    "bp_tier": "BUY_ZONE_VOLUME_UNCONFIRMED",
-    "pivot": 187.71,
-    "close": 188.06,
-    "pct_vs_pivot": 0.19,
-    "invalidation": 166.28,
+    "state": "NEAR_TRIGGER",
+    "bp_tier": "APPROACHING",
+    "pivot": 189.57,
+    "close": 188.68,
+    "pct_vs_pivot": -0.47,
+    "invalidation": 181.21,
     "setup": "VCP / cup with handle (cup with handle)",
     "rs3": 93.0,
     "earnings": "2027-02-03",
-    "earn_days": 26,
+    "earn_days": 25,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1704,36 +1468,9 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/CDW.png",
+     "src": "charts/2026-12-28/CDW.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "AVPT",
-    "name": "AvePoint, Inc.",
-    "state": "TRIGGERED",
-    "bp_tier": "BUY_POINT_NOW",
-    "pivot": 18.99,
-    "close": 19.0,
-    "pct_vs_pivot": 0.05,
-    "invalidation": 17.06,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 92.0,
-    "earnings": "2027-02-25",
-    "earn_days": 41,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/AVPT.png",
-     "label": "Deepvue daily",
-     "source": "deepvue"
     },
     "breakout_date": null,
     "volume_ratio": null
@@ -1744,13 +1481,13 @@
     "state": "NEAR_TRIGGER",
     "bp_tier": "APPROACHING",
     "pivot": 473.59,
-    "close": 470.85,
-    "pct_vs_pivot": -0.58,
+    "close": 470.14,
+    "pct_vs_pivot": -0.73,
     "invalidation": 428.8,
     "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 87.0,
+    "rs3": 88.0,
     "earnings": "2027-02-03",
-    "earn_days": 26,
+    "earn_days": 25,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1758,7 +1495,7 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/CPAY.png",
+     "src": "charts/2026-12-28/CPAY.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1771,13 +1508,13 @@
     "state": "NEAR_TRIGGER",
     "bp_tier": "APPROACHING",
     "pivot": 95.13,
-    "close": 94.36,
-    "pct_vs_pivot": -0.81,
+    "close": 94.28,
+    "pct_vs_pivot": -0.89,
     "invalidation": 83.89,
     "setup": "VCP / cup with handle (cup with handle)",
     "rs3": 93.0,
     "earnings": "2027-02-04",
-    "earn_days": 27,
+    "earn_days": 26,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1785,142 +1522,7 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/EXPO.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "VCEL",
-    "name": "Vericel Corporation",
-    "state": "NEAR_TRIGGER",
-    "bp_tier": "APPROACHING",
-    "pivot": 64.09,
-    "close": 63.19,
-    "pct_vs_pivot": -1.4,
-    "invalidation": 60.0,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 96.0,
-    "earnings": "2027-02-25",
-    "earn_days": 41,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/VCEL.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "ETON",
-    "name": "Eton Pharmaceuticals, Inc.",
-    "state": "NEAR_TRIGGER",
-    "bp_tier": "DATA_SUSPECT",
-    "pivot": 70.64,
-    "close": 69.28,
-    "pct_vs_pivot": -1.93,
-    "invalidation": 57.02,
-    "setup": "Power consolidation",
-    "rs3": 90.0,
-    "earnings": "2027-03-25",
-    "earn_days": 61,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/ETON.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "FWONA",
-    "name": "Formula One Group",
-    "state": "NEAR_TRIGGER",
-    "bp_tier": "APPROACHING",
-    "pivot": 110.75,
-    "close": 108.48,
-    "pct_vs_pivot": -2.05,
-    "invalidation": 104.92,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 91.0,
-    "earnings": "2027-02-25",
-    "earn_days": 41,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/FWONA.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "EW",
-    "name": "Edwards Lifesciences Corporation",
-    "state": "NEAR_TRIGGER",
-    "bp_tier": "APPROACHING",
-    "pivot": 108.94,
-    "close": 106.12,
-    "pct_vs_pivot": -2.59,
-    "invalidation": 101.65,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 85.0,
-    "earnings": "2027-02-09",
-    "earn_days": 30,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/EW.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    },
-    "breakout_date": null,
-    "volume_ratio": null
-   },
-   {
-    "symbol": "CHYM",
-    "name": "Chime Financial, Inc. Class A Common Stock",
-    "state": "NEAR_TRIGGER",
-    "bp_tier": "APPROACHING",
-    "pivot": 34.91,
-    "close": 34.01,
-    "pct_vs_pivot": -2.59,
-    "invalidation": 32.71,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 88.0,
-    "earnings": "2027-02-24",
-    "earn_days": 40,
-    "equity": {
-     "code": "A",
-     "tag": "CANSLIM Tier A",
-     "reason": null,
-     "color": "green"
-    },
-    "chart": {
-     "src": "charts/2026-12-24/CHYM.png",
+     "src": "charts/2026-12-28/EXPO.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1933,13 +1535,13 @@
     "state": "NEAR_TRIGGER",
     "bp_tier": "APPROACHING",
     "pivot": 184.01,
-    "close": 179.18,
-    "pct_vs_pivot": -2.62,
+    "close": 181.01,
+    "pct_vs_pivot": -1.63,
     "invalidation": 166.69,
     "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 84.0,
+    "rs3": 86.0,
     "earnings": "2027-02-04",
-    "earn_days": 27,
+    "earn_days": 26,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1947,7 +1549,88 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/PCTY.png",
+     "src": "charts/2026-12-28/PCTY.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    },
+    "breakout_date": null,
+    "volume_ratio": null
+   },
+   {
+    "symbol": "FWONA",
+    "name": "Formula One Group",
+    "state": "NEAR_TRIGGER",
+    "bp_tier": "APPROACHING",
+    "pivot": 110.75,
+    "close": 108.49,
+    "pct_vs_pivot": -2.04,
+    "invalidation": 104.92,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "rs3": 91.0,
+    "earnings": "2027-02-25",
+    "earn_days": 40,
+    "equity": {
+     "code": "A",
+     "tag": "CANSLIM Tier A",
+     "reason": null,
+     "color": "green"
+    },
+    "chart": {
+     "src": "charts/2026-12-28/FWONA.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    },
+    "breakout_date": null,
+    "volume_ratio": null
+   },
+   {
+    "symbol": "CRAI",
+    "name": "CRA International, Inc.",
+    "state": "NEAR_TRIGGER",
+    "bp_tier": "APPROACHING",
+    "pivot": 239.81,
+    "close": 234.91,
+    "pct_vs_pivot": -2.04,
+    "invalidation": 220.16,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "rs3": 92.0,
+    "earnings": "2027-02-25",
+    "earn_days": 40,
+    "equity": {
+     "code": "A",
+     "tag": "CANSLIM Tier A",
+     "reason": null,
+     "color": "green"
+    },
+    "chart": {
+     "src": "charts/2026-12-28/CRAI.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    },
+    "breakout_date": null,
+    "volume_ratio": null
+   },
+   {
+    "symbol": "APP",
+    "name": "AppLovin Corporation",
+    "state": "NEAR_TRIGGER",
+    "bp_tier": "APPROACHING",
+    "pivot": 509.68,
+    "close": 499.06,
+    "pct_vs_pivot": -2.08,
+    "invalidation": 383.54,
+    "setup": "High-tight flag",
+    "rs3": 98.0,
+    "earnings": "2027-02-10",
+    "earn_days": 30,
+    "equity": {
+     "code": "A",
+     "tag": "CANSLIM Tier A",
+     "reason": null,
+     "color": "green"
+    },
+    "chart": {
+     "src": "charts/2026-12-28/APP.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1959,14 +1642,14 @@
     "name": "Porch Group, Inc.",
     "state": "NEAR_TRIGGER",
     "bp_tier": "DATA_SUSPECT",
-    "pivot": 24.03,
-    "close": 23.33,
-    "pct_vs_pivot": -2.93,
+    "pivot": 24.3,
+    "close": 23.72,
+    "pct_vs_pivot": -2.39,
     "invalidation": 21.73,
     "setup": "VCP / cup with handle (cup with handle)",
-    "rs3": 94.0,
+    "rs3": 93.0,
     "earnings": "2027-02-10",
-    "earn_days": 31,
+    "earn_days": 30,
     "equity": {
      "code": "A",
      "tag": "CANSLIM Tier A",
@@ -1974,7 +1657,61 @@
      "color": "green"
     },
     "chart": {
-     "src": "charts/2026-12-24/PRCH.png",
+     "src": "charts/2026-12-28/PRCH.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    },
+    "breakout_date": null,
+    "volume_ratio": null
+   },
+   {
+    "symbol": "HNGE",
+    "name": "Hinge Health, Inc.",
+    "state": "NEAR_TRIGGER",
+    "bp_tier": "APPROACHING",
+    "pivot": 133.97,
+    "close": 130.76,
+    "pct_vs_pivot": -2.4,
+    "invalidation": 114.02,
+    "setup": "Power consolidation",
+    "rs3": 94.0,
+    "earnings": "2027-02-09",
+    "earn_days": 29,
+    "equity": {
+     "code": "A",
+     "tag": "CANSLIM Tier A",
+     "reason": null,
+     "color": "green"
+    },
+    "chart": {
+     "src": "charts/2026-12-28/HNGE.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    },
+    "breakout_date": null,
+    "volume_ratio": null
+   },
+   {
+    "symbol": "SN",
+    "name": "SharkNinja, Inc.",
+    "state": "NEAR_TRIGGER",
+    "bp_tier": "APPROACHING",
+    "pivot": 256.17,
+    "close": 248.53,
+    "pct_vs_pivot": -2.98,
+    "invalidation": 229.4,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "rs3": 92.0,
+    "earnings": "2027-02-10",
+    "earn_days": 30,
+    "equity": {
+     "code": "A",
+     "tag": "CANSLIM Tier A",
+     "reason": null,
+     "color": "green"
+    },
+    "chart": {
+     "src": "charts/2026-12-28/SN.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     },
@@ -1987,20 +1724,20 @@
   "canslim": [],
   "technical": [
    {
-    "symbol": "MYRG",
-    "pivot": 305.5,
-    "pivot_date": "2026-12-18",
-    "close": 321.28,
-    "pct_above_pivot": 5.17,
-    "breakout_date": "2026-12-21",
-    "volume_ratio": 0.99,
-    "volume_confirmed": false,
+    "symbol": "THC",
+    "pivot": 295.97,
+    "pivot_date": "2026-11-16",
+    "close": 310.89,
+    "pct_above_pivot": 5.04,
+    "breakout_date": "2026-12-18",
+    "volume_ratio": 3.14,
+    "volume_confirmed": true,
     "at_buy_point": false,
-    "invalidation": 267.07,
-    "risk_pct": 16.9,
+    "invalidation": 259.37,
+    "risk_pct": 16.6,
     "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "PASS",
-    "pct_from_high": -36.2,
+    "freshness": "FLAG",
+    "pct_from_high": -1.4,
     "equity": {
      "code": "UNV",
      "tag": "Ungraded",
@@ -2009,28 +1746,28 @@
     },
     "equity_tier": "UNVERIFIED",
     "rs3": 90.0,
-    "name": "MYR Group Inc.",
+    "name": "Tenet Healthcare Corporation",
     "chart": {
-     "src": "charts/2026-12-24/MYRG.png",
+     "src": "charts/2026-12-28/THC.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     }
    },
    {
-    "symbol": "ATI",
-    "pivot": 213.15,
+    "symbol": "NYT",
+    "pivot": 75.86,
     "pivot_date": "2026-12-18",
-    "close": 224.32,
-    "pct_above_pivot": 5.24,
+    "close": 79.7,
+    "pct_above_pivot": 5.06,
     "breakout_date": "2026-12-21",
-    "volume_ratio": 0.54,
+    "volume_ratio": 0.92,
     "volume_confirmed": false,
     "at_buy_point": false,
-    "invalidation": 194.86,
-    "risk_pct": 13.1,
+    "invalidation": 67.03,
+    "risk_pct": 15.9,
     "setup": "VCP / cup with handle (cup with handle)",
     "freshness": "PASS",
-    "pct_from_high": -7.9,
+    "pct_from_high": -8.5,
     "equity": {
      "code": "UNV",
      "tag": "Ungraded",
@@ -2038,29 +1775,29 @@
      "color": "yellow"
     },
     "equity_tier": "UNVERIFIED",
-    "rs3": 95.0,
-    "name": "ATI Inc.",
+    "rs3": 90.0,
+    "name": "The New York Times Company",
     "chart": {
-     "src": "charts/2026-12-24/ATI.png",
+     "src": "charts/2026-12-28/NYT.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     }
    },
    {
-    "symbol": "VRSN",
-    "pivot": 324.63,
-    "pivot_date": "2026-11-05",
-    "close": 342.37,
-    "pct_above_pivot": 5.46,
-    "breakout_date": "2026-12-18",
-    "volume_ratio": 2.39,
-    "volume_confirmed": true,
+    "symbol": "SGHT",
+    "pivot": 14.26,
+    "pivot_date": "2026-12-18",
+    "close": 14.99,
+    "pct_above_pivot": 5.16,
+    "breakout_date": "2026-12-21",
+    "volume_ratio": 1.39,
+    "volume_confirmed": false,
     "at_buy_point": false,
-    "invalidation": 299.0,
-    "risk_pct": 12.7,
-    "setup": "Flat base",
-    "freshness": "FLAG",
-    "pct_from_high": -0.4,
+    "invalidation": 12.0,
+    "risk_pct": 19.9,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "freshness": "PASS",
+    "pct_from_high": -1.2,
     "equity": {
      "code": "UNV",
      "tag": "Ungraded",
@@ -2068,10 +1805,10 @@
      "color": "yellow"
     },
     "equity_tier": "UNVERIFIED",
-    "rs3": 86.0,
-    "name": "VeriSign, Inc.",
+    "rs3": 97.0,
+    "name": "Sight Sciences, Inc.",
     "chart": {
-     "src": "charts/2026-12-24/VRSN.png",
+     "src": "charts/2026-12-28/SGHT.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     }
@@ -2080,17 +1817,17 @@
     "symbol": "GM",
     "pivot": 86.37,
     "pivot_date": "2026-12-18",
-    "close": 91.67,
-    "pct_above_pivot": 6.14,
+    "close": 90.83,
+    "pct_above_pivot": 5.16,
     "breakout_date": "2026-12-21",
     "volume_ratio": 1.64,
     "volume_confirmed": true,
     "at_buy_point": false,
     "invalidation": 80.09,
-    "risk_pct": 12.6,
+    "risk_pct": 11.8,
     "setup": "Three-weeks-tight",
     "freshness": "PASS",
-    "pct_from_high": -2.2,
+    "pct_from_high": -3.1,
     "equity": {
      "code": "UNV",
      "tag": "Ungraded",
@@ -2098,209 +1835,29 @@
      "color": "yellow"
     },
     "equity_tier": "UNVERIFIED",
-    "rs3": 85.0,
+    "rs3": 83.0,
     "name": "General Motors Company",
     "chart": {
-     "src": "charts/2026-12-24/GM.png",
+     "src": "charts/2026-12-28/GM.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     }
    },
    {
-    "symbol": "ORKA",
-    "pivot": 113.24,
-    "pivot_date": "2026-11-10",
-    "close": 120.19,
-    "pct_above_pivot": 6.14,
-    "breakout_date": "2026-12-16",
-    "volume_ratio": 5.3,
-    "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 93.06,
-    "risk_pct": 22.6,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "FLAG",
-    "pct_from_high": -3.4,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 94.0,
-    "name": "Oruka Therapeutics, Inc.",
-    "chart": {
-     "src": "charts/2026-12-24/ORKA.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    }
-   },
-   {
-    "symbol": "TLN",
-    "pivot": 411.05,
-    "pivot_date": "2026-12-18",
-    "close": 439.32,
-    "pct_above_pivot": 6.88,
-    "breakout_date": "2026-12-21",
-    "volume_ratio": 0.98,
+    "symbol": "NMM",
+    "pivot": 90.23,
+    "pivot_date": "2026-11-13",
+    "close": 94.9,
+    "pct_above_pivot": 5.18,
+    "breakout_date": "2026-12-17",
+    "volume_ratio": 0.92,
     "volume_confirmed": false,
     "at_buy_point": false,
-    "invalidation": 352.65,
-    "risk_pct": 19.7,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "PASS",
-    "pct_from_high": -2.3,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 95.0,
-    "name": "Talen Energy Corporation",
-    "chart": {
-     "src": "charts/2026-12-24/TLN.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    }
-   },
-   {
-    "symbol": "NTSK",
-    "pivot": 37.3,
-    "pivot_date": "2026-12-08",
-    "close": 40.01,
-    "pct_above_pivot": 7.27,
-    "breakout_date": "2026-12-18",
-    "volume_ratio": 3.03,
-    "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 32.08,
-    "risk_pct": 19.8,
-    "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "FLAG",
-    "pct_from_high": -1.8,
-    "equity": {
-     "code": "B",
-     "tag": "Tier B \u00b7 watch only",
-     "reason": "profit fail (TTM net income $-737M)",
-     "color": "blue"
-    },
-    "equity_tier": "B",
-    "rs3": 98.0,
-    "name": "Netskope, Inc. Class A Common Stock",
-    "chart": {
-     "src": "charts/2026-12-24/NTSK.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    }
-   },
-   {
-    "symbol": "CHEF",
-    "pivot": 110.0,
-    "pivot_date": "2026-11-11",
-    "close": 118.49,
-    "pct_above_pivot": 7.72,
-    "breakout_date": "2026-12-14",
-    "volume_ratio": 0.88,
-    "volume_confirmed": false,
-    "at_buy_point": false,
-    "invalidation": 100.05,
-    "risk_pct": 15.6,
+    "invalidation": 80.36,
+    "risk_pct": 15.3,
     "setup": "Flat base",
     "freshness": "FLAG",
-    "pct_from_high": -1.6,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 85.0,
-    "name": "The Chefs' Warehouse, Inc.",
-    "chart": {
-     "src": "charts/2026-12-24/CHEF.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    }
-   },
-   {
-    "symbol": "VSNT",
-    "pivot": 38.32,
-    "pivot_date": "2026-12-11",
-    "close": 42.74,
-    "pct_above_pivot": 11.53,
-    "breakout_date": "2026-12-21",
-    "volume_ratio": 1.13,
-    "volume_confirmed": false,
-    "at_buy_point": false,
-    "invalidation": 32.94,
-    "risk_pct": 22.9,
-    "setup": "Power consolidation",
-    "freshness": "PASS",
-    "pct_from_high": -11.1,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 95.0,
-    "name": "Versant Media Group, Inc. Class A",
-    "chart": {
-     "src": "charts/2026-12-24/VSNT.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    }
-   },
-   {
-    "symbol": "GENC",
-    "pivot": 18.25,
-    "pivot_date": "2026-10-13",
-    "close": 20.47,
-    "pct_above_pivot": 12.16,
-    "breakout_date": "2026-12-11",
-    "volume_ratio": 5.61,
-    "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 16.34,
-    "risk_pct": 20.2,
-    "setup": "Flat base",
-    "freshness": "FLAG",
-    "pct_from_high": -4.4,
-    "equity": {
-     "code": "UNV",
-     "tag": "Ungraded",
-     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
-     "color": "yellow"
-    },
-    "equity_tier": "UNVERIFIED",
-    "rs3": 90.0,
-    "name": "Gencor Industries, Inc.",
-    "chart": {
-     "src": "charts/2026-12-24/GENC.png",
-     "label": "Daily chart (Yahoo data)",
-     "source": "yahoo"
-    }
-   },
-   {
-    "symbol": "IRD",
-    "pivot": 5.2,
-    "pivot_date": "2026-12-10",
-    "close": 5.98,
-    "pct_above_pivot": 15.0,
-    "breakout_date": "2026-12-14",
-    "volume_ratio": 4.16,
-    "volume_confirmed": true,
-    "at_buy_point": false,
-    "invalidation": 4.24,
-    "risk_pct": 29.1,
-    "setup": "Power consolidation",
-    "freshness": "FLAG",
-    "pct_from_high": -15.4,
+    "pct_from_high": -2.2,
     "equity": {
      "code": "NG",
      "tag": "Not graded",
@@ -2311,81 +1868,288 @@
     "rs3": null,
     "name": null,
     "chart": {
-     "src": "charts/2026-12-24/IRD.png",
+     "src": "charts/2026-12-28/NMM.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     }
    },
    {
-    "symbol": "RPD",
-    "pivot": 18.56,
-    "pivot_date": "2026-10-28",
-    "close": 21.83,
-    "pct_above_pivot": 17.62,
-    "breakout_date": "2026-12-04",
-    "volume_ratio": 0.58,
+    "symbol": "RBLX",
+    "pivot": 74.37,
+    "pivot_date": "2026-12-14",
+    "close": 78.48,
+    "pct_above_pivot": 5.53,
+    "breakout_date": "2026-12-21",
+    "volume_ratio": 1.87,
+    "volume_confirmed": true,
+    "at_buy_point": false,
+    "invalidation": 67.69,
+    "risk_pct": 13.7,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "freshness": "PASS",
+    "pct_from_high": -13.8,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 98.0,
+    "name": "Roblox Corporation",
+    "chart": {
+     "src": "charts/2026-12-28/RBLX.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    }
+   },
+   {
+    "symbol": "MYRG",
+    "pivot": 305.5,
+    "pivot_date": "2026-12-18",
+    "close": 323.3,
+    "pct_above_pivot": 5.83,
+    "breakout_date": "2026-12-21",
+    "volume_ratio": 0.99,
     "volume_confirmed": false,
     "at_buy_point": false,
-    "invalidation": 13.43,
-    "risk_pct": 38.5,
+    "invalidation": 267.07,
+    "risk_pct": 17.4,
     "setup": "VCP / cup with handle (cup with handle)",
-    "freshness": "FLAG",
-    "pct_from_high": -0.2,
+    "freshness": "PASS",
+    "pct_from_high": -35.8,
     "equity": {
-     "code": "FAIL",
-     "tag": "Failed CANSLIM",
-     "reason": "fails sales -2.5% YoY",
-     "color": "red"
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
     },
-    "equity_tier": "FAILED_VERIFIED_GATE",
-    "rs3": 97.0,
-    "name": "Rapid7, Inc.",
+    "equity_tier": "UNVERIFIED",
+    "rs3": 91.0,
+    "name": "MYR Group Inc.",
     "chart": {
-     "src": "charts/2026-12-24/RPD.png",
+     "src": "charts/2026-12-28/MYRG.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    }
+   },
+   {
+    "symbol": "NOVT",
+    "pivot": 136.17,
+    "pivot_date": "2026-12-18",
+    "close": 145.71,
+    "pct_above_pivot": 7.01,
+    "breakout_date": "2026-12-21",
+    "volume_ratio": 1.33,
+    "volume_confirmed": false,
+    "at_buy_point": false,
+    "invalidation": 117.17,
+    "risk_pct": 19.6,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "freshness": "PASS",
+    "pct_from_high": -17.4,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 88.0,
+    "name": "Novanta Inc.",
+    "chart": {
+     "src": "charts/2026-12-28/NOVT.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    }
+   },
+   {
+    "symbol": "CHEF",
+    "pivot": 110.0,
+    "pivot_date": "2026-11-11",
+    "close": 118.03,
+    "pct_above_pivot": 7.3,
+    "breakout_date": "2026-12-14",
+    "volume_ratio": 0.88,
+    "volume_confirmed": false,
+    "at_buy_point": false,
+    "invalidation": 100.05,
+    "risk_pct": 15.2,
+    "setup": "Flat base",
+    "freshness": "FLAG",
+    "pct_from_high": -2.0,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 88.0,
+    "name": "The Chefs' Warehouse, Inc.",
+    "chart": {
+     "src": "charts/2026-12-28/CHEF.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    }
+   },
+   {
+    "symbol": "AUBN",
+    "pivot": 27.0,
+    "pivot_date": "2026-12-02",
+    "close": 29.1,
+    "pct_above_pivot": 7.78,
+    "breakout_date": "2026-12-23",
+    "volume_ratio": 0.4,
+    "volume_confirmed": false,
+    "at_buy_point": false,
+    "invalidation": 24.42,
+    "risk_pct": 16.1,
+    "setup": "Three-weeks-tight",
+    "freshness": "PASS",
+    "pct_from_high": -6.1,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 90.0,
+    "name": "Auburn National Bancorporation, Inc.",
+    "chart": {
+     "src": "charts/2026-12-28/AUBN.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    }
+   },
+   {
+    "symbol": "TLN",
+    "pivot": 411.05,
+    "pivot_date": "2026-12-18",
+    "close": 444.7,
+    "pct_above_pivot": 8.19,
+    "breakout_date": "2026-12-21",
+    "volume_ratio": 0.98,
+    "volume_confirmed": false,
+    "at_buy_point": false,
+    "invalidation": 352.65,
+    "risk_pct": 20.7,
+    "setup": "VCP / cup with handle (cup with handle)",
+    "freshness": "PASS",
+    "pct_from_high": -1.1,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 96.0,
+    "name": "Talen Energy Corporation",
+    "chart": {
+     "src": "charts/2026-12-28/TLN.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    }
+   },
+   {
+    "symbol": "VSNT",
+    "pivot": 38.32,
+    "pivot_date": "2026-12-11",
+    "close": 43.37,
+    "pct_above_pivot": 13.18,
+    "breakout_date": "2026-12-21",
+    "volume_ratio": 1.13,
+    "volume_confirmed": false,
+    "at_buy_point": false,
+    "invalidation": 32.94,
+    "risk_pct": 24.0,
+    "setup": "Power consolidation",
+    "freshness": "PASS",
+    "pct_from_high": -8.9,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 95.0,
+    "name": "Versant Media Group, Inc. Class A",
+    "chart": {
+     "src": "charts/2026-12-28/VSNT.png",
+     "label": "Daily chart (Yahoo data)",
+     "source": "yahoo"
+    }
+   },
+   {
+    "symbol": "IRD",
+    "pivot": 5.2,
+    "pivot_date": "2026-12-10",
+    "close": 5.92,
+    "pct_above_pivot": 13.85,
+    "breakout_date": "2026-12-14",
+    "volume_ratio": 4.16,
+    "volume_confirmed": true,
+    "at_buy_point": false,
+    "invalidation": 4.24,
+    "risk_pct": 28.4,
+    "setup": "Power consolidation",
+    "freshness": "FLAG",
+    "pct_from_high": -16.3,
+    "equity": {
+     "code": "UNV",
+     "tag": "Ungraded",
+     "reason": "no fundamentals data (UNVERIFIED, not a pass)",
+     "color": "yellow"
+    },
+    "equity_tier": "UNVERIFIED",
+    "rs3": 96.0,
+    "name": "Opus Genetics, Inc.",
+    "chart": {
+     "src": "charts/2026-12-28/IRD.png",
      "label": "Daily chart (Yahoo data)",
      "source": "yahoo"
     }
    }
   ],
-  "count": 12
+  "count": 13
  },
- "volume_unconfirmed_count": 138,
+ "volume_unconfirmed_count": 133,
  "held_back": null,
  "tier_counts": {
-  "BUY_POINT_NOW": 12,
-  "BUY_ZONE_VOLUME_UNCONFIRMED": 138,
-  "APPROACHING": 145,
-  "EXTENDED": 12,
-  "BASE_FORMING": 204,
-  "NO_BASE": 429,
+  "BUY_POINT_NOW": 6,
+  "BUY_ZONE_VOLUME_UNCONFIRMED": 133,
+  "APPROACHING": 164,
+  "EXTENDED": 13,
+  "BASE_FORMING": 247,
+  "NO_BASE": 390,
   "INVALIDATED": 0,
-  "DATA_SUSPECT": 146,
-  "UNVERIFIED": 42
+  "DATA_SUSPECT": 151,
+  "UNVERIFIED": 46
  },
  "watch_next": {
-  "canslim_buy_now": [
-   "AVPT",
-   "PRG"
-  ],
+  "canslim_buy_now": [],
   "canslim_near": [
-   "HNGE",
    "UI",
    "ATEN",
-   "FIGS",
+   "PLMR",
    "VMRK",
+   "FLYW",
    "GEN"
   ],
   "top_technical": [
    "TAC",
+   "JOYY",
    "AMRZ",
    "PBA",
-   "RBLX",
    "OOMA"
   ]
  },
  "tenx_weekly": {
-  "week_ending": "2026-12-18",
-  "source": "10x/dashboard/10X_Weekly_2026-12-18.html",
+  "week_ending": "2026-12-24",
+  "source": "10x/dashboard/10X_Weekly_2026-12-24.html",
   "top5": [
    {
     "rank": "1",
@@ -2401,27 +2165,27 @@
     "ticker": "GKOS",
     "status": "UNDER REVIEW",
     "name": "Glaukos Corporation",
-    "bear": "0.19x",
-    "base": "0.93x",
-    "bull": "2.25x"
+    "bear": "0.18x",
+    "base": "0.88x",
+    "bull": "2.14x"
    },
    {
     "rank": "3",
-    "ticker": "TGTX",
-    "status": "UNDER REVIEW",
-    "name": "TG Therapeutics, Inc.",
-    "bear": "0.22x",
-    "base": "1.34x",
-    "bull": "3.48x"
-   },
-   {
-    "rank": "4",
     "ticker": "XERS",
     "status": "UNDER REVIEW",
     "name": "Xeris Biopharma Holdings, Inc.",
     "bear": "0.10x",
-    "base": "1.41x",
-    "bull": "3.65x"
+    "base": "1.40x",
+    "bull": "3.61x"
+   },
+   {
+    "rank": "4",
+    "ticker": "TGTX",
+    "status": "UNDER REVIEW",
+    "name": "TG Therapeutics, Inc.",
+    "bear": "0.21x",
+    "base": "1.33x",
+    "bull": "3.43x"
    },
    {
     "rank": "5",
@@ -2429,11 +2193,11 @@
     "status": "UNDER REVIEW",
     "name": "Viridian Therapeutics, Inc.",
     "bear": "0.09x",
-    "base": "1.65x",
-    "bull": "5.22x"
+    "base": "1.62x",
+    "bull": "5.11x"
    }
   ],
-  "new_this_week": "18 operating companies first seen this week, including names with RS \u2265 90 and within 10% of the 52-week high: BB, CRCT, DUOL, LIFE, RDWR, RPRX, SI, and 11 others.",
+  "new_this_week": "12 operating companies first seen this week, including names with RS \u2265 90 and within 10% of the 52-week high: LIFE, RDWR, and 10 others.",
   "excluded_ma": [
    "ACB",
    "ADT",
@@ -2442,10 +2206,13 @@
    "BILL",
    "BRZE",
    "BWIN",
+   "CARS",
    "CART",
    "CBNK",
    "CCC",
+   "CMRC",
    "CZR",
+   "DH",
    "EXK",
    "GFR",
    "GSAT",
@@ -2459,6 +2226,7 @@
    "LNTH",
    "MOD",
    "NATL",
+   "NSC",
    "NUS",
    "OPCH",
    "PAG",
@@ -2471,13 +2239,16 @@
    "RXO",
    "RYTM",
    "SGRY",
+   "SIF",
    "SLAB",
    "SLN",
    "SYNA",
+   "TXNM",
    "ULBI",
    "VREX",
    "VRNS",
    "WTRG",
+   "XIFR",
    "ZS"
   ],
   "tables": [
@@ -2485,254 +2256,254 @@
     "title": "Leaders near highs (2-to-100 Leadership)",
     "rows": [
      {
-      "ticker": "RAL",
-      "company": "Ralliant Corp",
-      "industry": "Machinery",
-      "mcap_m": "$8,524",
-      "off_high": "-0.01%",
-      "rs": "93",
-      "setup": "DATA SUSPECT",
-      "leaps": false
+      "ticker": "AHR",
+      "company": "American Healthcare REIT, Inc.",
+      "industry": "Diversified REITs",
+      "mcap_m": "$15,265",
+      "off_high": "0.00%",
+      "rs": "91",
+      "setup": "EXTENDED",
+      "leaps": true
      },
      {
-      "ticker": "LFTO",
-      "company": "Liftoff Mobile, Inc. Common Stock",
-      "industry": "Media",
-      "mcap_m": "$5,610",
-      "off_high": "-0.09%",
-      "rs": "95",
+      "ticker": "LLYVK",
+      "company": "Liberty Live Group",
+      "industry": "Entertainment",
+      "mcap_m": "$10,709",
+      "off_high": "-0.07%",
+      "rs": "87",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "MSGR",
+      "company": "MSG Rangers Corp Class A",
+      "industry": "\u2014",
+      "mcap_m": "$3,040",
+      "off_high": "-0.11%",
+      "rs": "99",
       "setup": "NO BASE",
       "leaps": false
      },
      {
-      "ticker": "ZETA",
-      "company": "Zeta Global Holdings Corp.",
-      "industry": "Software",
-      "mcap_m": "$9,754",
+      "ticker": "BATRK",
+      "company": "Atlanta Braves Holdings, Inc.",
+      "industry": "Entertainment",
+      "mcap_m": "$3,831",
+      "off_high": "-0.15%",
+      "rs": "88",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "JAN",
+      "company": "Janus Living, Inc.",
+      "industry": "Residential REITs",
+      "mcap_m": "$9,505",
+      "off_high": "-0.18%",
+      "rs": "92",
+      "setup": "AT BUY POINT",
+      "leaps": false
+     },
+     {
+      "ticker": "PLMR",
+      "company": "Palomar Holdings, Inc.",
+      "industry": "Insurance",
+      "mcap_m": "$4,597",
       "off_high": "-0.28%",
-      "rs": "97",
-      "setup": "NEAR PIVOT",
+      "rs": "93",
+      "setup": "AT BUY POINT",
       "leaps": false
      },
      {
-      "ticker": "ZIM",
-      "company": "ZIM Integrated Shipping Services Ltd.",
-      "industry": "Marine Transportation",
-      "mcap_m": "$3,952",
-      "off_high": "-0.33%",
-      "rs": "89",
-      "setup": "NEAR PIVOT",
+      "ticker": "TKO",
+      "company": "TKO Group Holdings, Inc.",
+      "industry": "Entertainment",
+      "mcap_m": "$16,446",
+      "off_high": "-0.30%",
+      "rs": "82",
+      "setup": "AT BUY POINT",
       "leaps": true
      },
      {
-      "ticker": "ALKS",
-      "company": "Alkermes plc",
-      "industry": "Biotechnology",
-      "mcap_m": "$11,600",
-      "off_high": "-0.34%",
-      "rs": "97",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "COKE",
-      "company": "Coca-Cola Consolidated, Inc.",
-      "industry": "Beverages",
-      "mcap_m": "$14,924",
-      "off_high": "-0.46%",
+      "ticker": "LLYVA",
+      "company": "Liberty Live Group",
+      "industry": "Entertainment",
+      "mcap_m": "$10,713",
+      "off_high": "-0.32%",
       "rs": "87",
-      "setup": "DATA SUSPECT",
-      "leaps": false
+      "setup": "AT BUY POINT",
+      "leaps": true
      },
      {
-      "ticker": "AVPT",
-      "company": "AvePoint, Inc.",
+      "ticker": "RBRK",
+      "company": "Rubrik, Inc.",
       "industry": "Software",
-      "mcap_m": "$4,036",
-      "off_high": "-0.48%",
-      "rs": "96",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "ETON",
-      "company": "Eton Pharmaceuticals, Inc.",
-      "industry": "Pharmaceuticals",
-      "mcap_m": "$2,088",
-      "off_high": "-0.52%",
-      "rs": "98",
-      "setup": "DATA SUSPECT",
+      "mcap_m": "$29,724",
+      "off_high": "-0.47%",
+      "rs": "97",
+      "setup": "NO BASE",
       "leaps": false
      },
      {
-      "ticker": "RLAY",
-      "company": "Relay Therapeutics, Inc.",
-      "industry": "Biotechnology",
-      "mcap_m": "$5,470",
-      "off_high": "-0.62%",
-      "rs": "97",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "PI",
-      "company": "Impinj, Inc.",
-      "industry": "Semiconductors & Semiconductor Equipment",
-      "mcap_m": "$6,644",
-      "off_high": "-0.76%",
-      "rs": "94",
-      "setup": "NEAR PIVOT",
+      "ticker": "SBRA",
+      "company": "Sabra Health Care REIT, Inc.",
+      "industry": "Diversified REITs",
+      "mcap_m": "$5,906",
+      "off_high": "-0.48%",
+      "rs": "83",
+      "setup": "AT BUY POINT",
       "leaps": true
      },
      {
       "ticker": "CON",
       "company": "Concentra Group Holdings Parent, Inc.",
       "industry": "Health Care Providers & Services",
-      "mcap_m": "$5,631",
-      "off_high": "-0.80%",
+      "mcap_m": "$5,777",
+      "off_high": "-0.55%",
       "rs": "96",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "GKOS",
+      "company": "Glaukos Corporation",
+      "industry": "Health Care Equipment & Supplies",
+      "mcap_m": "$16,442",
+      "off_high": "-0.61%",
+      "rs": "98",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "CR",
+      "company": "Crane Company",
+      "industry": "Machinery",
+      "mcap_m": "$13,464",
+      "off_high": "-0.61%",
+      "rs": "84",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "TAC",
+      "company": "TransAlta Corporation",
+      "industry": "Independent Power and Renewable Electricity Producers",
+      "mcap_m": "$4,943",
+      "off_high": "-0.67%",
+      "rs": "88",
+      "setup": "NEAR PIVOT",
+      "leaps": false
+     },
+     {
+      "ticker": "CVLT",
+      "company": "Commvault Systems, Inc.",
+      "industry": "Software",
+      "mcap_m": "$7,581",
+      "off_high": "-0.74%",
+      "rs": "95",
+      "setup": "AT BUY POINT",
+      "leaps": false
+     },
+     {
+      "ticker": "GEN",
+      "company": "Gen Digital Inc.",
+      "industry": "Software",
+      "mcap_m": "$19,436",
+      "off_high": "-0.76%",
+      "rs": "94",
       "setup": "NEAR PIVOT",
       "leaps": true
      },
      {
-      "ticker": "HNGE",
-      "company": "Hinge Health, Inc.",
-      "industry": "Health Care Providers & Services",
-      "mcap_m": "$10,703",
-      "off_high": "-0.87%",
-      "rs": "98",
-      "setup": "EXTENDED",
+      "ticker": "BIP",
+      "company": "Brookfield Infrastructure Partners L.P.",
+      "industry": "Multi-Utilities",
+      "mcap_m": "$23,371",
+      "off_high": "-0.78%",
+      "rs": "94",
+      "setup": "NEAR PIVOT",
+      "leaps": false
+     },
+     {
+      "ticker": "EXPO",
+      "company": "Exponent, Inc.",
+      "industry": "Professional Services",
+      "mcap_m": "$4,488",
+      "off_high": "-0.78%",
+      "rs": "94",
+      "setup": "NEAR PIVOT",
       "leaps": true
      },
      {
-      "ticker": "TXNM",
-      "company": "TXNM Energy, Inc.",
-      "industry": "Electric Utilities",
-      "mcap_m": "$6,515",
-      "off_high": "-1.01%",
-      "rs": "65",
-      "setup": "NO BASE",
+      "ticker": "OUT",
+      "company": "Outfront Media Inc.",
+      "industry": "Specialized REITs",
+      "mcap_m": "$6,093",
+      "off_high": "-0.83%",
+      "rs": "89",
+      "setup": "DATA SUSPECT",
+      "leaps": false
+     },
+     {
+      "ticker": "COKE",
+      "company": "Coca-Cola Consolidated, Inc.",
+      "industry": "Beverages",
+      "mcap_m": "$15,030",
+      "off_high": "-0.83%",
+      "rs": "88",
+      "setup": "DATA SUSPECT",
       "leaps": false
      },
      {
       "ticker": "SEPN",
       "company": "Septerna Inc",
       "industry": "Pharmaceuticals",
-      "mcap_m": "$2,499",
-      "off_high": "-1.14%",
+      "mcap_m": "$2,611",
+      "off_high": "-0.87%",
       "rs": "96",
       "setup": "DATA SUSPECT",
-      "leaps": false
-     },
-     {
-      "ticker": "XERS",
-      "company": "Xeris Biopharma Holdings, Inc.",
-      "industry": "Pharmaceuticals",
-      "mcap_m": "$3,778",
-      "off_high": "-1.15%",
-      "rs": "99",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "GRND",
-      "company": "Grindr Inc.",
-      "industry": "Software",
-      "mcap_m": "$3,239",
-      "off_high": "-1.15%",
-      "rs": "91",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "EXPO",
-      "company": "Exponent, Inc.",
-      "industry": "Professional Services",
-      "mcap_m": "$4,521",
-      "off_high": "-1.21%",
-      "rs": "94",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "ATEN",
-      "company": "A10 Networks, Inc.",
-      "industry": "Software",
-      "mcap_m": "$3,411",
-      "off_high": "-1.22%",
-      "rs": "97",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "WOR",
-      "company": "Worthington Industries, Inc.",
-      "industry": "Metals & Mining",
-      "mcap_m": "$3,298",
-      "off_high": "-1.22%",
-      "rs": "85",
-      "setup": "NO BASE",
-      "leaps": false
-     },
-     {
-      "ticker": "PRCH",
-      "company": "Porch Group, Inc.",
-      "industry": "Software",
-      "mcap_m": "$2,709",
-      "off_high": "-1.24%",
-      "rs": "98",
-      "setup": "DATA SUSPECT",
-      "leaps": false
-     },
-     {
-      "ticker": "AHR",
-      "company": "American Healthcare REIT, Inc.",
-      "industry": "Diversified REITs",
-      "mcap_m": "$14,785",
-      "off_high": "-1.26%",
-      "rs": "89",
-      "setup": "AT BUY POINT",
       "leaps": false
      },
      {
       "ticker": "AXGN",
       "company": "AxoGen, Inc.",
       "industry": "Health Care Equipment & Supplies",
-      "mcap_m": "$3,944",
-      "off_high": "-1.35%",
-      "rs": "96",
+      "mcap_m": "$4,027",
+      "off_high": "-0.90%",
+      "rs": "97",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "ITT",
+      "company": "ITT Inc.",
+      "industry": "Machinery",
+      "mcap_m": "$20,704",
+      "off_high": "-0.93%",
+      "rs": "85",
       "setup": "NEAR PIVOT",
       "leaps": true
      },
      {
-      "ticker": "CRCT",
-      "company": "Cricut, Inc.",
-      "industry": "Electronic Equipment, Instruments & Components",
-      "mcap_m": "$2,180",
-      "off_high": "-1.36%",
-      "rs": "98",
-      "setup": "DATA SUSPECT",
-      "leaps": false
-     },
-     {
-      "ticker": "HAE",
-      "company": "Haemonetics Corporation",
-      "industry": "Health Care Equipment & Supplies",
-      "mcap_m": "$6,128",
-      "off_high": "-1.40%",
-      "rs": "96",
-      "setup": "NEAR PIVOT",
+      "ticker": "JOYY",
+      "company": "JOYY, Inc. Sponsored ADR Class A",
+      "industry": "Interactive Media & Services",
+      "mcap_m": "$4,193",
+      "off_high": "-0.97%",
+      "rs": "89",
+      "setup": "AT BUY POINT",
       "leaps": true
      },
      {
-      "ticker": "BBIO",
-      "company": "BridgeBio Pharma, Inc.",
-      "industry": "Biotechnology",
-      "mcap_m": "$17,818",
-      "off_high": "-1.46%",
-      "rs": "92",
+      "ticker": "CPA",
+      "company": "Copa Holdings, S.A.",
+      "industry": "Passenger Airlines",
+      "mcap_m": "$6,558",
+      "off_high": "-0.99%",
+      "rs": "87",
       "setup": "NEAR PIVOT",
-      "leaps": false
+      "leaps": true
      }
     ]
    },
@@ -2740,102 +2511,32 @@
     "title": "Emerging leaders (Emerging 10X)",
     "rows": [
      {
-      "ticker": "ZETA",
-      "company": "Zeta Global Holdings Corp.",
-      "industry": "Software",
-      "mcap_m": "$9,754",
+      "ticker": "PLMR",
+      "company": "Palomar Holdings, Inc.",
+      "industry": "Insurance",
+      "mcap_m": "$4,597",
       "off_high": "-0.28%",
-      "rs": "97",
-      "setup": "NEAR PIVOT",
+      "rs": "93",
+      "setup": "AT BUY POINT",
       "leaps": false
      },
      {
-      "ticker": "ZIM",
-      "company": "ZIM Integrated Shipping Services Ltd.",
-      "industry": "Marine Transportation",
-      "mcap_m": "$3,952",
-      "off_high": "-0.33%",
-      "rs": "89",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "AVPT",
-      "company": "AvePoint, Inc.",
-      "industry": "Software",
-      "mcap_m": "$4,036",
+      "ticker": "SBRA",
+      "company": "Sabra Health Care REIT, Inc.",
+      "industry": "Diversified REITs",
+      "mcap_m": "$5,906",
       "off_high": "-0.48%",
-      "rs": "96",
-      "setup": "NEAR PIVOT",
+      "rs": "83",
+      "setup": "AT BUY POINT",
       "leaps": true
-     },
-     {
-      "ticker": "ETON",
-      "company": "Eton Pharmaceuticals, Inc.",
-      "industry": "Pharmaceuticals",
-      "mcap_m": "$2,088",
-      "off_high": "-0.52%",
-      "rs": "98",
-      "setup": "DATA SUSPECT",
-      "leaps": false
-     },
-     {
-      "ticker": "SGHT",
-      "company": "Sight Sciences, Inc.",
-      "industry": "Health Care Equipment & Supplies",
-      "mcap_m": "$786",
-      "off_high": "-0.67%",
-      "rs": "98",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "FEIM",
-      "company": "Frequency Electronics, Inc.",
-      "industry": "Electronic Equipment, Instruments & Components",
-      "mcap_m": "$1,133",
-      "off_high": "-0.84%",
-      "rs": "96",
-      "setup": "DATA SUSPECT",
-      "leaps": false
      },
      {
       "ticker": "SEPN",
       "company": "Septerna Inc",
       "industry": "Pharmaceuticals",
-      "mcap_m": "$2,499",
-      "off_high": "-1.14%",
+      "mcap_m": "$2,611",
+      "off_high": "-0.87%",
       "rs": "96",
-      "setup": "DATA SUSPECT",
-      "leaps": false
-     },
-     {
-      "ticker": "XERS",
-      "company": "Xeris Biopharma Holdings, Inc.",
-      "industry": "Pharmaceuticals",
-      "mcap_m": "$3,778",
-      "off_high": "-1.15%",
-      "rs": "99",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "GRND",
-      "company": "Grindr Inc.",
-      "industry": "Software",
-      "mcap_m": "$3,239",
-      "off_high": "-1.15%",
-      "rs": "91",
-      "setup": "NEAR PIVOT",
-      "leaps": true
-     },
-     {
-      "ticker": "PRCH",
-      "company": "Porch Group, Inc.",
-      "industry": "Software",
-      "mcap_m": "$2,709",
-      "off_high": "-1.24%",
-      "rs": "98",
       "setup": "DATA SUSPECT",
       "leaps": false
      },
@@ -2843,48 +2544,118 @@
       "ticker": "AXGN",
       "company": "AxoGen, Inc.",
       "industry": "Health Care Equipment & Supplies",
-      "mcap_m": "$3,944",
-      "off_high": "-1.35%",
-      "rs": "96",
+      "mcap_m": "$4,027",
+      "off_high": "-0.90%",
+      "rs": "97",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "CPA",
+      "company": "Copa Holdings, S.A.",
+      "industry": "Passenger Airlines",
+      "mcap_m": "$6,558",
+      "off_high": "-0.99%",
+      "rs": "87",
       "setup": "NEAR PIVOT",
       "leaps": true
+     },
+     {
+      "ticker": "ZIM",
+      "company": "ZIM Integrated Shipping Services Ltd.",
+      "industry": "Marine Transportation",
+      "mcap_m": "$4,053",
+      "off_high": "-1.38%",
+      "rs": "90",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "SGHT",
+      "company": "Sight Sciences, Inc.",
+      "industry": "Health Care Equipment & Supplies",
+      "mcap_m": "$816",
+      "off_high": "-1.61%",
+      "rs": "98",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "TPC",
+      "company": "Tutor Perini Corporation",
+      "industry": "Construction & Engineering",
+      "mcap_m": "$5,404",
+      "off_high": "-1.63%",
+      "rs": "91",
+      "setup": "AT BUY POINT",
+      "leaps": true
+     },
+     {
+      "ticker": "EMBJ",
+      "company": "Embraer S.A.",
+      "industry": "Aerospace & Defense",
+      "mcap_m": "$3,717",
+      "off_high": "-1.65%",
+      "rs": "87",
+      "setup": "DATA SUSPECT",
+      "leaps": false
+     },
+     {
+      "ticker": "VRDN",
+      "company": "Viridian Therapeutics, Inc.",
+      "industry": "Biotechnology",
+      "mcap_m": "$4,618",
+      "off_high": "-1.79%",
+      "rs": "97",
+      "setup": "DATA SUSPECT",
+      "leaps": false
      },
      {
       "ticker": "VCEL",
       "company": "Vericel Corporation",
       "industry": "Biotechnology",
-      "mcap_m": "$3,226",
-      "off_high": "-1.61%",
+      "mcap_m": "$3,205",
+      "off_high": "-2.07%",
       "rs": "96",
       "setup": "NEAR PIVOT",
       "leaps": true
      },
      {
-      "ticker": "CBLL",
-      "company": "CeriBell, Inc.",
-      "industry": "Health Care Equipment & Supplies",
-      "mcap_m": "$1,246",
-      "off_high": "-1.71%",
-      "rs": "94",
+      "ticker": "XERS",
+      "company": "Xeris Biopharma Holdings, Inc.",
+      "industry": "Pharmaceuticals",
+      "mcap_m": "$3,759",
+      "off_high": "-2.44%",
+      "rs": "99",
+      "setup": "NEAR PIVOT",
+      "leaps": true
+     },
+     {
+      "ticker": "CLMB",
+      "company": "Climb Global Solutions, Inc.",
+      "industry": "Electronic Equipment, Instruments & Components",
+      "mcap_m": "$888",
+      "off_high": "-2.48%",
+      "rs": "97",
       "setup": "DATA SUSPECT",
       "leaps": false
      },
      {
-      "ticker": "NAVN",
-      "company": "Navan, Inc.",
-      "industry": "Software",
-      "mcap_m": "$8,143",
-      "off_high": "-2.58%",
-      "rs": "98",
-      "setup": "DATA SUSPECT",
-      "leaps": false
+      "ticker": "OOMA",
+      "company": "Ooma, Inc.",
+      "industry": "Diversified Telecommunication Services",
+      "mcap_m": "$704",
+      "off_high": "-2.54%",
+      "rs": "95",
+      "setup": "AT BUY POINT",
+      "leaps": true
      },
      {
       "ticker": "FENC",
       "company": "Fennec Pharmaceuticals Inc.",
       "industry": "Biotechnology",
-      "mcap_m": "$645",
-      "off_high": "-2.61%",
+      "mcap_m": "$639",
+      "off_high": "-2.66%",
       "rs": "98",
       "setup": "NEAR PIVOT",
       "leaps": true
@@ -2894,75 +2665,51 @@
   ]
  },
  "watchlists": {
-  "prior_date": "2026-12-23",
+  "prior_date": "2026-12-24",
   "lists": [
    {
     "key": "tenx",
     "name": "10x leaders",
-    "count": 30,
+    "count": 29,
     "symbols": [
      {
-      "symbol": "JOYY",
-      "rs_3m": null,
-      "new": true,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "TAC",
-      "rs_3m": null,
-      "new": false,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "OOMA",
-      "rs_3m": null,
-      "new": false,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "SPNT",
+      "symbol": "RCEL",
       "rs_3m": null,
       "new": true,
       "bpn": null
      },
      {
-      "symbol": "EPR",
+      "symbol": "MEOH",
       "rs_3m": null,
       "new": true,
       "bpn": null
      },
      {
-      "symbol": "SBAC",
+      "symbol": "ZBRA",
       "rs_3m": null,
       "new": true,
       "bpn": null
      },
      {
-      "symbol": "MAA",
+      "symbol": "STNG",
       "rs_3m": null,
       "new": true,
       "bpn": null
      },
      {
-      "symbol": "LLYVA",
+      "symbol": "HTGC",
       "rs_3m": null,
-      "new": false,
+      "new": true,
       "bpn": null
      },
      {
-      "symbol": "TPC",
+      "symbol": "TLN",
       "rs_3m": null,
-      "new": false,
+      "new": true,
       "bpn": null
      },
      {
-      "symbol": "BATRK",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "AXGN",
+      "symbol": "CON",
       "rs_3m": null,
       "new": false,
       "bpn": null
@@ -2974,37 +2721,7 @@
       "bpn": null
      },
      {
-      "symbol": "GKOS",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "ZIM",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "CON",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "TKO",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "LLYVK",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "CR",
+      "symbol": "CVLT",
       "rs_3m": null,
       "new": false,
       "bpn": null
@@ -3016,214 +2733,19 @@
       "bpn": null
      },
      {
-      "symbol": "JAN",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "CVLT",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
       "symbol": "PLMR",
       "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "XERS",
-      "rs_3m": null,
       "new": false,
       "bpn": null
      },
      {
-      "symbol": "ITT",
+      "symbol": "HAE",
       "rs_3m": null,
       "new": true,
       "bpn": null
      },
      {
-      "symbol": "CPA",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "GEN",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "EXPO",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "FENC",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "VCEL",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "AHR",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     }
-    ],
-    "added": [
-     "JOYY",
-     "SPNT",
-     "EPR",
-     "SBAC",
-     "MAA",
-     "TKO",
-     "JAN",
-     "PLMR",
-     "ITT",
-     "GEN",
-     "EXPO",
-     "FENC"
-    ],
-    "removed": [
-     "RELY",
-     "DNTH",
-     "TVTX",
-     "CLF",
-     "CASY",
-     "DPZ",
-     "PLUS",
-     "RLAY",
-     "ATEN"
-    ],
-    "verified": true
-   },
-   {
-    "key": "canslim",
-    "name": "CANSLIM focus list",
-    "count": 39,
-    "symbols": [
-     {
-      "symbol": "AVPT",
-      "rs_3m": null,
-      "new": false,
-      "bpn": "canslim"
-     },
-     {
-      "symbol": "PRG",
-      "rs_3m": null,
-      "new": true,
-      "bpn": "canslim"
-     },
-     {
-      "symbol": "AMRZ",
-      "rs_3m": null,
-      "new": true,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "PBA",
-      "rs_3m": null,
-      "new": false,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "WTW",
-      "rs_3m": null,
-      "new": false,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "CASY",
-      "rs_3m": null,
-      "new": true,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "SLDE",
-      "rs_3m": null,
-      "new": false,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "RBLX",
-      "rs_3m": null,
-      "new": false,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "THC",
-      "rs_3m": null,
-      "new": false,
-      "bpn": "tech"
-     },
-     {
-      "symbol": "FLYW",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "ATEN",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "CPAY",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "VCEL",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "EXPO",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "FWONA",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "CHYM",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "PCTY",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "SAIL",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "PLMR",
+      "symbol": "CMBT",
       "rs_3m": null,
       "new": true,
       "bpn": null
@@ -3235,13 +2757,244 @@
       "bpn": null
      },
      {
+      "symbol": "NTSK",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "S",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "TPC",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "ZIM",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "PLUS",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "BATRK",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "LLYVA",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "EXPO",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "DGX",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "LLYVK",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "TKO",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "TENB",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
       "symbol": "GKOS",
       "rs_3m": null,
       "new": false,
       "bpn": null
      },
      {
+      "symbol": "CPA",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "XERS",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     }
+    ],
+    "added": [
+     "RCEL",
+     "MEOH",
+     "ZBRA",
+     "STNG",
+     "HTGC",
+     "TLN",
+     "HAE",
+     "CMBT",
+     "NTSK",
+     "S",
+     "PLUS",
+     "DGX",
+     "TENB"
+    ],
+    "removed": [
+     "JOYY",
+     "TAC",
+     "OOMA",
+     "SPNT",
+     "EPR",
+     "SBAC",
+     "MAA",
+     "CR",
+     "JAN",
+     "ITT",
+     "GEN",
+     "FENC",
+     "VCEL",
+     "AHR"
+    ],
+    "verified": true
+   },
+   {
+    "key": "canslim",
+    "name": "CANSLIM focus list",
+    "count": 43,
+    "symbols": [
+     {
+      "symbol": "JOYY",
+      "rs_3m": null,
+      "new": true,
+      "bpn": "tech"
+     },
+     {
+      "symbol": "OOMA",
+      "rs_3m": null,
+      "new": true,
+      "bpn": "tech"
+     },
+     {
+      "symbol": "BUG",
+      "rs_3m": null,
+      "new": true,
+      "bpn": "tech"
+     },
+     {
+      "symbol": "TAC",
+      "rs_3m": null,
+      "new": true,
+      "bpn": "tech"
+     },
+     {
+      "symbol": "AMRZ",
+      "rs_3m": null,
+      "new": false,
+      "bpn": "tech"
+     },
+     {
+      "symbol": "PBA",
+      "rs_3m": null,
+      "new": false,
+      "bpn": "tech"
+     },
+     {
+      "symbol": "FLYW",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "PRG",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "GEN",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
       "symbol": "VMRK",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "GCT",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "CDW",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "CPAY",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "APP",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "HNGE",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "EXPO",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "CRAI",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "FWONA",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "PCTY",
       "rs_3m": null,
       "new": false,
       "bpn": null
@@ -3253,25 +3006,19 @@
       "bpn": null
      },
      {
-      "symbol": "ANF",
+      "symbol": "PLMR",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "AVGO",
       "rs_3m": null,
       "new": true,
       "bpn": null
      },
      {
-      "symbol": "ARQT",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "MIR",
-      "rs_3m": null,
-      "new": true,
-      "bpn": null
-     },
-     {
-      "symbol": "CPNG",
+      "symbol": "ROL",
       "rs_3m": null,
       "new": true,
       "bpn": null
@@ -3279,19 +3026,31 @@
      {
       "symbol": "CON",
       "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "AXGN",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "TLN",
+      "rs_3m": null,
       "new": true,
       "bpn": null
      },
      {
-      "symbol": "RLAY",
+      "symbol": "UI",
       "rs_3m": null,
-      "new": false,
+      "new": true,
       "bpn": null
      },
      {
-      "symbol": "FTNT",
+      "symbol": "S",
       "rs_3m": null,
-      "new": false,
+      "new": true,
       "bpn": null
      },
      {
@@ -3301,13 +3060,61 @@
       "bpn": null
      },
      {
+      "symbol": "BIP",
+      "rs_3m": null,
+      "new": false,
+      "bpn": null
+     },
+     {
+      "symbol": "LIFE",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "TPC",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
       "symbol": "CVLT",
       "rs_3m": null,
       "new": false,
       "bpn": null
      },
      {
-      "symbol": "CDW",
+      "symbol": "AHR",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "PLTR",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "V",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "WELL",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "CR",
+      "rs_3m": null,
+      "new": true,
+      "bpn": null
+     },
+     {
+      "symbol": "ARMK",
       "rs_3m": null,
       "new": true,
       "bpn": null
@@ -3319,25 +3126,13 @@
       "bpn": null
      },
      {
-      "symbol": "RPD",
+      "symbol": "RDWR",
       "rs_3m": null,
       "new": true,
       "bpn": null
      },
      {
-      "symbol": "PANW",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "ATI",
-      "rs_3m": null,
-      "new": false,
-      "bpn": null
-     },
-     {
-      "symbol": "BIP",
+      "symbol": "FTNT",
       "rs_3m": null,
       "new": false,
       "bpn": null
@@ -3350,79 +3145,87 @@
      }
     ],
     "added": [
-     "PRG",
-     "AMRZ",
+     "JOYY",
+     "OOMA",
+     "BUG",
+     "TAC",
+     "GEN",
+     "GCT",
+     "APP",
+     "HNGE",
+     "CRAI",
+     "AVGO",
+     "ROL",
+     "TLN",
+     "UI",
+     "S",
+     "LIFE",
+     "TPC",
+     "AHR",
+     "PLTR",
+     "V",
+     "WELL",
+     "CR",
+     "ARMK",
+     "RDWR"
+    ],
+    "removed": [
+     "AVPT",
+     "WTW",
      "CASY",
-     "FLYW",
-     "PCTY",
+     "SLDE",
+     "RBLX",
+     "THC",
+     "ATEN",
+     "VCEL",
+     "CHYM",
      "SAIL",
-     "PLMR",
+     "GKOS",
      "ANF",
      "ARQT",
      "MIR",
      "CPNG",
-     "CON",
-     "CDW",
-     "RPD"
-    ],
-    "removed": [
-     "VSTS",
-     "JOYY",
-     "ADP",
-     "ENSG",
-     "AJG",
-     "AMT",
-     "BEPC",
-     "VRSN",
-     "SMC",
-     "GM",
-     "TGTX",
-     "GEN",
-     "HNGE",
-     "XERS",
-     "TPC",
-     "CMCSA",
-     "CVNA",
-     "CR",
-     "LIFE",
-     "PLUS"
+     "RLAY",
+     "RPD",
+     "PANW",
+     "ATI"
     ],
     "verified": true
    }
   ],
   "sync": "verified",
-  "synced_at": "4:41 PM ET"
+  "synced_at": "6:33 PM ET"
  },
  "pipeline": [
   {
    "name": "Deepvue extract",
    "status": "ok",
    "detail": "27/27 screens",
-   "at": "1:35 PM ET"
+   "at": "4:31 PM ET"
   },
   {
    "name": "Equity Research",
    "status": "ok",
    "detail": "Tier file received",
-   "at": "1:41 PM ET"
+   "at": "5:05 PM ET"
   },
   {
    "name": "Market Intelligence",
    "status": "ok",
    "detail": "NEUTRAL/MODERATE",
-   "at": "5:02 PM ET"
+   "at": "5:01 PM ET"
   },
   {
    "name": "Technical Setups",
    "status": "ok",
    "detail": "Gate PASS",
-   "at": "3:46 PM ET"
+   "at": "5:32 PM ET"
   },
   {
    "name": "Evening Brief",
    "status": "ok",
    "detail": "Built",
-   "at": "4:28 PM ET"
+   "at": "6:25 PM ET"
   },
   {
    "name": "Weinstein shadow",
@@ -3434,25 +3237,25 @@
    "name": "Deepvue watchlist sync",
    "status": "ok",
    "detail": "Read back and matched",
-   "at": "4:41 PM ET"
+   "at": "6:33 PM ET"
   }
  ],
  "weinstein": {
   "scorecard_date": "2027-01-08",
   "start_date": "2026-12-09",
-  "runs_completed": 12,
-  "runs_failed": 0,
-  "sessions_elapsed": 12,
+  "runs_completed": 13,
+  "runs_failed": 1,
+  "sessions_elapsed": 13,
   "runs_planned": 21,
   "last_result": "OK",
   "last_run": "6:35 PM ET",
   "candidates": 97,
-  "s2_pct": 37.99,
+  "s2_pct": 38.19,
   "note": "Shadow only. The Jan 8 review covers reliability and preliminary results, not proof of an edge."
  },
  "sources": {
-  "tiers": "2026-12-24/technical_tiered/buy_point_tiers_2026-12-24.json",
-  "equity": "trial_2026-11/session_33_2026-12-24/tiered_candidates_2026-12-24.json",
-  "handoff": "2026-12-24/technical_tiered/HANDOFF_to_Evening_Brief_2026-12-24.md"
+  "tiers": "2026-12-28/technical_tiered/buy_point_tiers_2026-12-28.json",
+  "equity": "trial_2026-11/session_34_2026-12-28/tiered_candidates_2026-12-28.json",
+  "handoff": "2026-12-28/technical_tiered/HANDOFF_to_Evening_Brief_2026-12-28.md"
  }
 }
